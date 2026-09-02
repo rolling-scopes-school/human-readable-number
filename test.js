@@ -1,6 +1,9 @@
 const assert = require('assert');
 
 const toReadable = require('./src');
+const fromReadable = require('./src').fromReadable;
+const CAN_NOT_READ = require('./src').CAN_NOT_READ;
+const TOO_BIG = require('./src').TOO_BIG;
 
 
 it('Should return \'zero\' when 0 given', () => {
@@ -6001,4 +6004,6022 @@ it('Should return \'nine hundred ninety nine\' when 999 given', () => {
   const readable = toReadable(999);
 
   assert.equal(readable, 'nine hundred ninety nine');
+});
+
+it('Should return 0 when \'zero\' given', () => {
+  const number = fromReadable('zero');
+
+  assert.equal(number, 0);
+});
+
+it('Should return 1 when \'one\' given', () => {
+  const number = fromReadable('one');
+
+  assert.equal(number, 1);
+});
+
+it('Should return 2 when \'two\' given', () => {
+  const number = fromReadable('two');
+
+  assert.equal(number, 2);
+});
+
+it('Should return 3 when \'three\' given', () => {
+  const number = fromReadable('three');
+
+  assert.equal(number, 3);
+});
+
+it('Should return 4 when \'four\' given', () => {
+  const number = fromReadable('four');
+
+  assert.equal(number, 4);
+});
+
+it('Should return 5 when \'five\' given', () => {
+  const number = fromReadable('five');
+
+  assert.equal(number, 5);
+});
+
+it('Should return 6 when \'six\' given', () => {
+  const number = fromReadable('six');
+
+  assert.equal(number, 6);
+});
+
+it('Should return 7 when \'seven\' given', () => {
+  const number = fromReadable('seven');
+
+  assert.equal(number, 7);
+});
+
+it('Should return 8 when \'eight\' given', () => {
+  const number = fromReadable('eight');
+
+  assert.equal(number, 8);
+});
+
+it('Should return 9 when \'nine\' given', () => {
+  const number = fromReadable('nine');
+
+  assert.equal(number, 9);
+});
+
+it('Should return 10 when \'ten\' given', () => {
+  const number = fromReadable('ten');
+
+  assert.equal(number, 10);
+});
+
+it('Should return 11 when \'eleven\' given', () => {
+  const number = fromReadable('eleven');
+
+  assert.equal(number, 11);
+});
+
+it('Should return 12 when \'twelve\' given', () => {
+  const number = fromReadable('twelve');
+
+  assert.equal(number, 12);
+});
+
+it('Should return 13 when \'thirteen\' given', () => {
+  const number = fromReadable('thirteen');
+
+  assert.equal(number, 13);
+});
+
+it('Should return 14 when \'fourteen\' given', () => {
+  const number = fromReadable('fourteen');
+
+  assert.equal(number, 14);
+});
+
+it('Should return 15 when \'fifteen\' given', () => {
+  const number = fromReadable('fifteen');
+
+  assert.equal(number, 15);
+});
+
+it('Should return 16 when \'sixteen\' given', () => {
+  const number = fromReadable('sixteen');
+
+  assert.equal(number, 16);
+});
+
+it('Should return 17 when \'seventeen\' given', () => {
+  const number = fromReadable('seventeen');
+
+  assert.equal(number, 17);
+});
+
+it('Should return 18 when \'eighteen\' given', () => {
+  const number = fromReadable('eighteen');
+
+  assert.equal(number, 18);
+});
+
+it('Should return 19 when \'nineteen\' given', () => {
+  const number = fromReadable('nineteen');
+
+  assert.equal(number, 19);
+});
+
+it('Should return 20 when \'twenty\' given', () => {
+  const number = fromReadable('twenty');
+
+  assert.equal(number, 20);
+});
+
+it('Should return 21 when \'twenty one\' given', () => {
+  const number = fromReadable('twenty one');
+
+  assert.equal(number, 21);
+});
+
+it('Should return 22 when \'twenty two\' given', () => {
+  const number = fromReadable('twenty two');
+
+  assert.equal(number, 22);
+});
+
+it('Should return 23 when \'twenty three\' given', () => {
+  const number = fromReadable('twenty three');
+
+  assert.equal(number, 23);
+});
+
+it('Should return 24 when \'twenty four\' given', () => {
+  const number = fromReadable('twenty four');
+
+  assert.equal(number, 24);
+});
+
+it('Should return 25 when \'twenty five\' given', () => {
+  const number = fromReadable('twenty five');
+
+  assert.equal(number, 25);
+});
+
+it('Should return 26 when \'twenty six\' given', () => {
+  const number = fromReadable('twenty six');
+
+  assert.equal(number, 26);
+});
+
+it('Should return 27 when \'twenty seven\' given', () => {
+  const number = fromReadable('twenty seven');
+
+  assert.equal(number, 27);
+});
+
+it('Should return 28 when \'twenty eight\' given', () => {
+  const number = fromReadable('twenty eight');
+
+  assert.equal(number, 28);
+});
+
+it('Should return 29 when \'twenty nine\' given', () => {
+  const number = fromReadable('twenty nine');
+
+  assert.equal(number, 29);
+});
+
+it('Should return 30 when \'thirty\' given', () => {
+  const number = fromReadable('thirty');
+
+  assert.equal(number, 30);
+});
+
+it('Should return 31 when \'thirty one\' given', () => {
+  const number = fromReadable('thirty one');
+
+  assert.equal(number, 31);
+});
+
+it('Should return 32 when \'thirty two\' given', () => {
+  const number = fromReadable('thirty two');
+
+  assert.equal(number, 32);
+});
+
+it('Should return 33 when \'thirty three\' given', () => {
+  const number = fromReadable('thirty three');
+
+  assert.equal(number, 33);
+});
+
+it('Should return 34 when \'thirty four\' given', () => {
+  const number = fromReadable('thirty four');
+
+  assert.equal(number, 34);
+});
+
+it('Should return 35 when \'thirty five\' given', () => {
+  const number = fromReadable('thirty five');
+
+  assert.equal(number, 35);
+});
+
+it('Should return 36 when \'thirty six\' given', () => {
+  const number = fromReadable('thirty six');
+
+  assert.equal(number, 36);
+});
+
+it('Should return 37 when \'thirty seven\' given', () => {
+  const number = fromReadable('thirty seven');
+
+  assert.equal(number, 37);
+});
+
+it('Should return 38 when \'thirty eight\' given', () => {
+  const number = fromReadable('thirty eight');
+
+  assert.equal(number, 38);
+});
+
+it('Should return 39 when \'thirty nine\' given', () => {
+  const number = fromReadable('thirty nine');
+
+  assert.equal(number, 39);
+});
+
+it('Should return 40 when \'forty\' given', () => {
+  const number = fromReadable('forty');
+
+  assert.equal(number, 40);
+});
+
+it('Should return 41 when \'forty one\' given', () => {
+  const number = fromReadable('forty one');
+
+  assert.equal(number, 41);
+});
+
+it('Should return 42 when \'forty two\' given', () => {
+  const number = fromReadable('forty two');
+
+  assert.equal(number, 42);
+});
+
+it('Should return 43 when \'forty three\' given', () => {
+  const number = fromReadable('forty three');
+
+  assert.equal(number, 43);
+});
+
+it('Should return 44 when \'forty four\' given', () => {
+  const number = fromReadable('forty four');
+
+  assert.equal(number, 44);
+});
+
+it('Should return 45 when \'forty five\' given', () => {
+  const number = fromReadable('forty five');
+
+  assert.equal(number, 45);
+});
+
+it('Should return 46 when \'forty six\' given', () => {
+  const number = fromReadable('forty six');
+
+  assert.equal(number, 46);
+});
+
+it('Should return 47 when \'forty seven\' given', () => {
+  const number = fromReadable('forty seven');
+
+  assert.equal(number, 47);
+});
+
+it('Should return 48 when \'forty eight\' given', () => {
+  const number = fromReadable('forty eight');
+
+  assert.equal(number, 48);
+});
+
+it('Should return 49 when \'forty nine\' given', () => {
+  const number = fromReadable('forty nine');
+
+  assert.equal(number, 49);
+});
+
+it('Should return 50 when \'fifty\' given', () => {
+  const number = fromReadable('fifty');
+
+  assert.equal(number, 50);
+});
+
+it('Should return 51 when \'fifty one\' given', () => {
+  const number = fromReadable('fifty one');
+
+  assert.equal(number, 51);
+});
+
+it('Should return 52 when \'fifty two\' given', () => {
+  const number = fromReadable('fifty two');
+
+  assert.equal(number, 52);
+});
+
+it('Should return 53 when \'fifty three\' given', () => {
+  const number = fromReadable('fifty three');
+
+  assert.equal(number, 53);
+});
+
+it('Should return 54 when \'fifty four\' given', () => {
+  const number = fromReadable('fifty four');
+
+  assert.equal(number, 54);
+});
+
+it('Should return 55 when \'fifty five\' given', () => {
+  const number = fromReadable('fifty five');
+
+  assert.equal(number, 55);
+});
+
+it('Should return 56 when \'fifty six\' given', () => {
+  const number = fromReadable('fifty six');
+
+  assert.equal(number, 56);
+});
+
+it('Should return 57 when \'fifty seven\' given', () => {
+  const number = fromReadable('fifty seven');
+
+  assert.equal(number, 57);
+});
+
+it('Should return 58 when \'fifty eight\' given', () => {
+  const number = fromReadable('fifty eight');
+
+  assert.equal(number, 58);
+});
+
+it('Should return 59 when \'fifty nine\' given', () => {
+  const number = fromReadable('fifty nine');
+
+  assert.equal(number, 59);
+});
+
+it('Should return 60 when \'sixty\' given', () => {
+  const number = fromReadable('sixty');
+
+  assert.equal(number, 60);
+});
+
+it('Should return 61 when \'sixty one\' given', () => {
+  const number = fromReadable('sixty one');
+
+  assert.equal(number, 61);
+});
+
+it('Should return 62 when \'sixty two\' given', () => {
+  const number = fromReadable('sixty two');
+
+  assert.equal(number, 62);
+});
+
+it('Should return 63 when \'sixty three\' given', () => {
+  const number = fromReadable('sixty three');
+
+  assert.equal(number, 63);
+});
+
+it('Should return 64 when \'sixty four\' given', () => {
+  const number = fromReadable('sixty four');
+
+  assert.equal(number, 64);
+});
+
+it('Should return 65 when \'sixty five\' given', () => {
+  const number = fromReadable('sixty five');
+
+  assert.equal(number, 65);
+});
+
+it('Should return 66 when \'sixty six\' given', () => {
+  const number = fromReadable('sixty six');
+
+  assert.equal(number, 66);
+});
+
+it('Should return 67 when \'sixty seven\' given', () => {
+  const number = fromReadable('sixty seven');
+
+  assert.equal(number, 67);
+});
+
+it('Should return 68 when \'sixty eight\' given', () => {
+  const number = fromReadable('sixty eight');
+
+  assert.equal(number, 68);
+});
+
+it('Should return 69 when \'sixty nine\' given', () => {
+  const number = fromReadable('sixty nine');
+
+  assert.equal(number, 69);
+});
+
+it('Should return 70 when \'seventy\' given', () => {
+  const number = fromReadable('seventy');
+
+  assert.equal(number, 70);
+});
+
+it('Should return 71 when \'seventy one\' given', () => {
+  const number = fromReadable('seventy one');
+
+  assert.equal(number, 71);
+});
+
+it('Should return 72 when \'seventy two\' given', () => {
+  const number = fromReadable('seventy two');
+
+  assert.equal(number, 72);
+});
+
+it('Should return 73 when \'seventy three\' given', () => {
+  const number = fromReadable('seventy three');
+
+  assert.equal(number, 73);
+});
+
+it('Should return 74 when \'seventy four\' given', () => {
+  const number = fromReadable('seventy four');
+
+  assert.equal(number, 74);
+});
+
+it('Should return 75 when \'seventy five\' given', () => {
+  const number = fromReadable('seventy five');
+
+  assert.equal(number, 75);
+});
+
+it('Should return 76 when \'seventy six\' given', () => {
+  const number = fromReadable('seventy six');
+
+  assert.equal(number, 76);
+});
+
+it('Should return 77 when \'seventy seven\' given', () => {
+  const number = fromReadable('seventy seven');
+
+  assert.equal(number, 77);
+});
+
+it('Should return 78 when \'seventy eight\' given', () => {
+  const number = fromReadable('seventy eight');
+
+  assert.equal(number, 78);
+});
+
+it('Should return 79 when \'seventy nine\' given', () => {
+  const number = fromReadable('seventy nine');
+
+  assert.equal(number, 79);
+});
+
+it('Should return 80 when \'eighty\' given', () => {
+  const number = fromReadable('eighty');
+
+  assert.equal(number, 80);
+});
+
+it('Should return 81 when \'eighty one\' given', () => {
+  const number = fromReadable('eighty one');
+
+  assert.equal(number, 81);
+});
+
+it('Should return 82 when \'eighty two\' given', () => {
+  const number = fromReadable('eighty two');
+
+  assert.equal(number, 82);
+});
+
+it('Should return 83 when \'eighty three\' given', () => {
+  const number = fromReadable('eighty three');
+
+  assert.equal(number, 83);
+});
+
+it('Should return 84 when \'eighty four\' given', () => {
+  const number = fromReadable('eighty four');
+
+  assert.equal(number, 84);
+});
+
+it('Should return 85 when \'eighty five\' given', () => {
+  const number = fromReadable('eighty five');
+
+  assert.equal(number, 85);
+});
+
+it('Should return 86 when \'eighty six\' given', () => {
+  const number = fromReadable('eighty six');
+
+  assert.equal(number, 86);
+});
+
+it('Should return 87 when \'eighty seven\' given', () => {
+  const number = fromReadable('eighty seven');
+
+  assert.equal(number, 87);
+});
+
+it('Should return 88 when \'eighty eight\' given', () => {
+  const number = fromReadable('eighty eight');
+
+  assert.equal(number, 88);
+});
+
+it('Should return 89 when \'eighty nine\' given', () => {
+  const number = fromReadable('eighty nine');
+
+  assert.equal(number, 89);
+});
+
+it('Should return 90 when \'ninety\' given', () => {
+  const number = fromReadable('ninety');
+
+  assert.equal(number, 90);
+});
+
+it('Should return 91 when \'ninety one\' given', () => {
+  const number = fromReadable('ninety one');
+
+  assert.equal(number, 91);
+});
+
+it('Should return 92 when \'ninety two\' given', () => {
+  const number = fromReadable('ninety two');
+
+  assert.equal(number, 92);
+});
+
+it('Should return 93 when \'ninety three\' given', () => {
+  const number = fromReadable('ninety three');
+
+  assert.equal(number, 93);
+});
+
+it('Should return 94 when \'ninety four\' given', () => {
+  const number = fromReadable('ninety four');
+
+  assert.equal(number, 94);
+});
+
+it('Should return 95 when \'ninety five\' given', () => {
+  const number = fromReadable('ninety five');
+
+  assert.equal(number, 95);
+});
+
+it('Should return 96 when \'ninety six\' given', () => {
+  const number = fromReadable('ninety six');
+
+  assert.equal(number, 96);
+});
+
+it('Should return 97 when \'ninety seven\' given', () => {
+  const number = fromReadable('ninety seven');
+
+  assert.equal(number, 97);
+});
+
+it('Should return 98 when \'ninety eight\' given', () => {
+  const number = fromReadable('ninety eight');
+
+  assert.equal(number, 98);
+});
+
+it('Should return 99 when \'ninety nine\' given', () => {
+  const number = fromReadable('ninety nine');
+
+  assert.equal(number, 99);
+});
+
+it('Should return 100 when \'one hundred\' given', () => {
+  const number = fromReadable('one hundred');
+
+  assert.equal(number, 100);
+});
+
+it('Should return 101 when \'one hundred one\' given', () => {
+  const number = fromReadable('one hundred one');
+
+  assert.equal(number, 101);
+});
+
+it('Should return 102 when \'one hundred two\' given', () => {
+  const number = fromReadable('one hundred two');
+
+  assert.equal(number, 102);
+});
+
+it('Should return 103 when \'one hundred three\' given', () => {
+  const number = fromReadable('one hundred three');
+
+  assert.equal(number, 103);
+});
+
+it('Should return 104 when \'one hundred four\' given', () => {
+  const number = fromReadable('one hundred four');
+
+  assert.equal(number, 104);
+});
+
+it('Should return 105 when \'one hundred five\' given', () => {
+  const number = fromReadable('one hundred five');
+
+  assert.equal(number, 105);
+});
+
+it('Should return 106 when \'one hundred six\' given', () => {
+  const number = fromReadable('one hundred six');
+
+  assert.equal(number, 106);
+});
+
+it('Should return 107 when \'one hundred seven\' given', () => {
+  const number = fromReadable('one hundred seven');
+
+  assert.equal(number, 107);
+});
+
+it('Should return 108 when \'one hundred eight\' given', () => {
+  const number = fromReadable('one hundred eight');
+
+  assert.equal(number, 108);
+});
+
+it('Should return 109 when \'one hundred nine\' given', () => {
+  const number = fromReadable('one hundred nine');
+
+  assert.equal(number, 109);
+});
+
+it('Should return 110 when \'one hundred ten\' given', () => {
+  const number = fromReadable('one hundred ten');
+
+  assert.equal(number, 110);
+});
+
+it('Should return 111 when \'one hundred eleven\' given', () => {
+  const number = fromReadable('one hundred eleven');
+
+  assert.equal(number, 111);
+});
+
+it('Should return 112 when \'one hundred twelve\' given', () => {
+  const number = fromReadable('one hundred twelve');
+
+  assert.equal(number, 112);
+});
+
+it('Should return 113 when \'one hundred thirteen\' given', () => {
+  const number = fromReadable('one hundred thirteen');
+
+  assert.equal(number, 113);
+});
+
+it('Should return 114 when \'one hundred fourteen\' given', () => {
+  const number = fromReadable('one hundred fourteen');
+
+  assert.equal(number, 114);
+});
+
+it('Should return 115 when \'one hundred fifteen\' given', () => {
+  const number = fromReadable('one hundred fifteen');
+
+  assert.equal(number, 115);
+});
+
+it('Should return 116 when \'one hundred sixteen\' given', () => {
+  const number = fromReadable('one hundred sixteen');
+
+  assert.equal(number, 116);
+});
+
+it('Should return 117 when \'one hundred seventeen\' given', () => {
+  const number = fromReadable('one hundred seventeen');
+
+  assert.equal(number, 117);
+});
+
+it('Should return 118 when \'one hundred eighteen\' given', () => {
+  const number = fromReadable('one hundred eighteen');
+
+  assert.equal(number, 118);
+});
+
+it('Should return 119 when \'one hundred nineteen\' given', () => {
+  const number = fromReadable('one hundred nineteen');
+
+  assert.equal(number, 119);
+});
+
+it('Should return 120 when \'one hundred twenty\' given', () => {
+  const number = fromReadable('one hundred twenty');
+
+  assert.equal(number, 120);
+});
+
+it('Should return 121 when \'one hundred twenty one\' given', () => {
+  const number = fromReadable('one hundred twenty one');
+
+  assert.equal(number, 121);
+});
+
+it('Should return 122 when \'one hundred twenty two\' given', () => {
+  const number = fromReadable('one hundred twenty two');
+
+  assert.equal(number, 122);
+});
+
+it('Should return 123 when \'one hundred twenty three\' given', () => {
+  const number = fromReadable('one hundred twenty three');
+
+  assert.equal(number, 123);
+});
+
+it('Should return 124 when \'one hundred twenty four\' given', () => {
+  const number = fromReadable('one hundred twenty four');
+
+  assert.equal(number, 124);
+});
+
+it('Should return 125 when \'one hundred twenty five\' given', () => {
+  const number = fromReadable('one hundred twenty five');
+
+  assert.equal(number, 125);
+});
+
+it('Should return 126 when \'one hundred twenty six\' given', () => {
+  const number = fromReadable('one hundred twenty six');
+
+  assert.equal(number, 126);
+});
+
+it('Should return 127 when \'one hundred twenty seven\' given', () => {
+  const number = fromReadable('one hundred twenty seven');
+
+  assert.equal(number, 127);
+});
+
+it('Should return 128 when \'one hundred twenty eight\' given', () => {
+  const number = fromReadable('one hundred twenty eight');
+
+  assert.equal(number, 128);
+});
+
+it('Should return 129 when \'one hundred twenty nine\' given', () => {
+  const number = fromReadable('one hundred twenty nine');
+
+  assert.equal(number, 129);
+});
+
+it('Should return 130 when \'one hundred thirty\' given', () => {
+  const number = fromReadable('one hundred thirty');
+
+  assert.equal(number, 130);
+});
+
+it('Should return 131 when \'one hundred thirty one\' given', () => {
+  const number = fromReadable('one hundred thirty one');
+
+  assert.equal(number, 131);
+});
+
+it('Should return 132 when \'one hundred thirty two\' given', () => {
+  const number = fromReadable('one hundred thirty two');
+
+  assert.equal(number, 132);
+});
+
+it('Should return 133 when \'one hundred thirty three\' given', () => {
+  const number = fromReadable('one hundred thirty three');
+
+  assert.equal(number, 133);
+});
+
+it('Should return 134 when \'one hundred thirty four\' given', () => {
+  const number = fromReadable('one hundred thirty four');
+
+  assert.equal(number, 134);
+});
+
+it('Should return 135 when \'one hundred thirty five\' given', () => {
+  const number = fromReadable('one hundred thirty five');
+
+  assert.equal(number, 135);
+});
+
+it('Should return 136 when \'one hundred thirty six\' given', () => {
+  const number = fromReadable('one hundred thirty six');
+
+  assert.equal(number, 136);
+});
+
+it('Should return 137 when \'one hundred thirty seven\' given', () => {
+  const number = fromReadable('one hundred thirty seven');
+
+  assert.equal(number, 137);
+});
+
+it('Should return 138 when \'one hundred thirty eight\' given', () => {
+  const number = fromReadable('one hundred thirty eight');
+
+  assert.equal(number, 138);
+});
+
+it('Should return 139 when \'one hundred thirty nine\' given', () => {
+  const number = fromReadable('one hundred thirty nine');
+
+  assert.equal(number, 139);
+});
+
+it('Should return 140 when \'one hundred forty\' given', () => {
+  const number = fromReadable('one hundred forty');
+
+  assert.equal(number, 140);
+});
+
+it('Should return 141 when \'one hundred forty one\' given', () => {
+  const number = fromReadable('one hundred forty one');
+
+  assert.equal(number, 141);
+});
+
+it('Should return 142 when \'one hundred forty two\' given', () => {
+  const number = fromReadable('one hundred forty two');
+
+  assert.equal(number, 142);
+});
+
+it('Should return 143 when \'one hundred forty three\' given', () => {
+  const number = fromReadable('one hundred forty three');
+
+  assert.equal(number, 143);
+});
+
+it('Should return 144 when \'one hundred forty four\' given', () => {
+  const number = fromReadable('one hundred forty four');
+
+  assert.equal(number, 144);
+});
+
+it('Should return 145 when \'one hundred forty five\' given', () => {
+  const number = fromReadable('one hundred forty five');
+
+  assert.equal(number, 145);
+});
+
+it('Should return 146 when \'one hundred forty six\' given', () => {
+  const number = fromReadable('one hundred forty six');
+
+  assert.equal(number, 146);
+});
+
+it('Should return 147 when \'one hundred forty seven\' given', () => {
+  const number = fromReadable('one hundred forty seven');
+
+  assert.equal(number, 147);
+});
+
+it('Should return 148 when \'one hundred forty eight\' given', () => {
+  const number = fromReadable('one hundred forty eight');
+
+  assert.equal(number, 148);
+});
+
+it('Should return 149 when \'one hundred forty nine\' given', () => {
+  const number = fromReadable('one hundred forty nine');
+
+  assert.equal(number, 149);
+});
+
+it('Should return 150 when \'one hundred fifty\' given', () => {
+  const number = fromReadable('one hundred fifty');
+
+  assert.equal(number, 150);
+});
+
+it('Should return 151 when \'one hundred fifty one\' given', () => {
+  const number = fromReadable('one hundred fifty one');
+
+  assert.equal(number, 151);
+});
+
+it('Should return 152 when \'one hundred fifty two\' given', () => {
+  const number = fromReadable('one hundred fifty two');
+
+  assert.equal(number, 152);
+});
+
+it('Should return 153 when \'one hundred fifty three\' given', () => {
+  const number = fromReadable('one hundred fifty three');
+
+  assert.equal(number, 153);
+});
+
+it('Should return 154 when \'one hundred fifty four\' given', () => {
+  const number = fromReadable('one hundred fifty four');
+
+  assert.equal(number, 154);
+});
+
+it('Should return 155 when \'one hundred fifty five\' given', () => {
+  const number = fromReadable('one hundred fifty five');
+
+  assert.equal(number, 155);
+});
+
+it('Should return 156 when \'one hundred fifty six\' given', () => {
+  const number = fromReadable('one hundred fifty six');
+
+  assert.equal(number, 156);
+});
+
+it('Should return 157 when \'one hundred fifty seven\' given', () => {
+  const number = fromReadable('one hundred fifty seven');
+
+  assert.equal(number, 157);
+});
+
+it('Should return 158 when \'one hundred fifty eight\' given', () => {
+  const number = fromReadable('one hundred fifty eight');
+
+  assert.equal(number, 158);
+});
+
+it('Should return 159 when \'one hundred fifty nine\' given', () => {
+  const number = fromReadable('one hundred fifty nine');
+
+  assert.equal(number, 159);
+});
+
+it('Should return 160 when \'one hundred sixty\' given', () => {
+  const number = fromReadable('one hundred sixty');
+
+  assert.equal(number, 160);
+});
+
+it('Should return 161 when \'one hundred sixty one\' given', () => {
+  const number = fromReadable('one hundred sixty one');
+
+  assert.equal(number, 161);
+});
+
+it('Should return 162 when \'one hundred sixty two\' given', () => {
+  const number = fromReadable('one hundred sixty two');
+
+  assert.equal(number, 162);
+});
+
+it('Should return 163 when \'one hundred sixty three\' given', () => {
+  const number = fromReadable('one hundred sixty three');
+
+  assert.equal(number, 163);
+});
+
+it('Should return 164 when \'one hundred sixty four\' given', () => {
+  const number = fromReadable('one hundred sixty four');
+
+  assert.equal(number, 164);
+});
+
+it('Should return 165 when \'one hundred sixty five\' given', () => {
+  const number = fromReadable('one hundred sixty five');
+
+  assert.equal(number, 165);
+});
+
+it('Should return 166 when \'one hundred sixty six\' given', () => {
+  const number = fromReadable('one hundred sixty six');
+
+  assert.equal(number, 166);
+});
+
+it('Should return 167 when \'one hundred sixty seven\' given', () => {
+  const number = fromReadable('one hundred sixty seven');
+
+  assert.equal(number, 167);
+});
+
+it('Should return 168 when \'one hundred sixty eight\' given', () => {
+  const number = fromReadable('one hundred sixty eight');
+
+  assert.equal(number, 168);
+});
+
+it('Should return 169 when \'one hundred sixty nine\' given', () => {
+  const number = fromReadable('one hundred sixty nine');
+
+  assert.equal(number, 169);
+});
+
+it('Should return 170 when \'one hundred seventy\' given', () => {
+  const number = fromReadable('one hundred seventy');
+
+  assert.equal(number, 170);
+});
+
+it('Should return 171 when \'one hundred seventy one\' given', () => {
+  const number = fromReadable('one hundred seventy one');
+
+  assert.equal(number, 171);
+});
+
+it('Should return 172 when \'one hundred seventy two\' given', () => {
+  const number = fromReadable('one hundred seventy two');
+
+  assert.equal(number, 172);
+});
+
+it('Should return 173 when \'one hundred seventy three\' given', () => {
+  const number = fromReadable('one hundred seventy three');
+
+  assert.equal(number, 173);
+});
+
+it('Should return 174 when \'one hundred seventy four\' given', () => {
+  const number = fromReadable('one hundred seventy four');
+
+  assert.equal(number, 174);
+});
+
+it('Should return 175 when \'one hundred seventy five\' given', () => {
+  const number = fromReadable('one hundred seventy five');
+
+  assert.equal(number, 175);
+});
+
+it('Should return 176 when \'one hundred seventy six\' given', () => {
+  const number = fromReadable('one hundred seventy six');
+
+  assert.equal(number, 176);
+});
+
+it('Should return 177 when \'one hundred seventy seven\' given', () => {
+  const number = fromReadable('one hundred seventy seven');
+
+  assert.equal(number, 177);
+});
+
+it('Should return 178 when \'one hundred seventy eight\' given', () => {
+  const number = fromReadable('one hundred seventy eight');
+
+  assert.equal(number, 178);
+});
+
+it('Should return 179 when \'one hundred seventy nine\' given', () => {
+  const number = fromReadable('one hundred seventy nine');
+
+  assert.equal(number, 179);
+});
+
+it('Should return 180 when \'one hundred eighty\' given', () => {
+  const number = fromReadable('one hundred eighty');
+
+  assert.equal(number, 180);
+});
+
+it('Should return 181 when \'one hundred eighty one\' given', () => {
+  const number = fromReadable('one hundred eighty one');
+
+  assert.equal(number, 181);
+});
+
+it('Should return 182 when \'one hundred eighty two\' given', () => {
+  const number = fromReadable('one hundred eighty two');
+
+  assert.equal(number, 182);
+});
+
+it('Should return 183 when \'one hundred eighty three\' given', () => {
+  const number = fromReadable('one hundred eighty three');
+
+  assert.equal(number, 183);
+});
+
+it('Should return 184 when \'one hundred eighty four\' given', () => {
+  const number = fromReadable('one hundred eighty four');
+
+  assert.equal(number, 184);
+});
+
+it('Should return 185 when \'one hundred eighty five\' given', () => {
+  const number = fromReadable('one hundred eighty five');
+
+  assert.equal(number, 185);
+});
+
+it('Should return 186 when \'one hundred eighty six\' given', () => {
+  const number = fromReadable('one hundred eighty six');
+
+  assert.equal(number, 186);
+});
+
+it('Should return 187 when \'one hundred eighty seven\' given', () => {
+  const number = fromReadable('one hundred eighty seven');
+
+  assert.equal(number, 187);
+});
+
+it('Should return 188 when \'one hundred eighty eight\' given', () => {
+  const number = fromReadable('one hundred eighty eight');
+
+  assert.equal(number, 188);
+});
+
+it('Should return 189 when \'one hundred eighty nine\' given', () => {
+  const number = fromReadable('one hundred eighty nine');
+
+  assert.equal(number, 189);
+});
+
+it('Should return 190 when \'one hundred ninety\' given', () => {
+  const number = fromReadable('one hundred ninety');
+
+  assert.equal(number, 190);
+});
+
+it('Should return 191 when \'one hundred ninety one\' given', () => {
+  const number = fromReadable('one hundred ninety one');
+
+  assert.equal(number, 191);
+});
+
+it('Should return 192 when \'one hundred ninety two\' given', () => {
+  const number = fromReadable('one hundred ninety two');
+
+  assert.equal(number, 192);
+});
+
+it('Should return 193 when \'one hundred ninety three\' given', () => {
+  const number = fromReadable('one hundred ninety three');
+
+  assert.equal(number, 193);
+});
+
+it('Should return 194 when \'one hundred ninety four\' given', () => {
+  const number = fromReadable('one hundred ninety four');
+
+  assert.equal(number, 194);
+});
+
+it('Should return 195 when \'one hundred ninety five\' given', () => {
+  const number = fromReadable('one hundred ninety five');
+
+  assert.equal(number, 195);
+});
+
+it('Should return 196 when \'one hundred ninety six\' given', () => {
+  const number = fromReadable('one hundred ninety six');
+
+  assert.equal(number, 196);
+});
+
+it('Should return 197 when \'one hundred ninety seven\' given', () => {
+  const number = fromReadable('one hundred ninety seven');
+
+  assert.equal(number, 197);
+});
+
+it('Should return 198 when \'one hundred ninety eight\' given', () => {
+  const number = fromReadable('one hundred ninety eight');
+
+  assert.equal(number, 198);
+});
+
+it('Should return 199 when \'one hundred ninety nine\' given', () => {
+  const number = fromReadable('one hundred ninety nine');
+
+  assert.equal(number, 199);
+});
+
+it('Should return 200 when \'two hundred\' given', () => {
+  const number = fromReadable('two hundred');
+
+  assert.equal(number, 200);
+});
+
+it('Should return 201 when \'two hundred one\' given', () => {
+  const number = fromReadable('two hundred one');
+
+  assert.equal(number, 201);
+});
+
+it('Should return 202 when \'two hundred two\' given', () => {
+  const number = fromReadable('two hundred two');
+
+  assert.equal(number, 202);
+});
+
+it('Should return 203 when \'two hundred three\' given', () => {
+  const number = fromReadable('two hundred three');
+
+  assert.equal(number, 203);
+});
+
+it('Should return 204 when \'two hundred four\' given', () => {
+  const number = fromReadable('two hundred four');
+
+  assert.equal(number, 204);
+});
+
+it('Should return 205 when \'two hundred five\' given', () => {
+  const number = fromReadable('two hundred five');
+
+  assert.equal(number, 205);
+});
+
+it('Should return 206 when \'two hundred six\' given', () => {
+  const number = fromReadable('two hundred six');
+
+  assert.equal(number, 206);
+});
+
+it('Should return 207 when \'two hundred seven\' given', () => {
+  const number = fromReadable('two hundred seven');
+
+  assert.equal(number, 207);
+});
+
+it('Should return 208 when \'two hundred eight\' given', () => {
+  const number = fromReadable('two hundred eight');
+
+  assert.equal(number, 208);
+});
+
+it('Should return 209 when \'two hundred nine\' given', () => {
+  const number = fromReadable('two hundred nine');
+
+  assert.equal(number, 209);
+});
+
+it('Should return 210 when \'two hundred ten\' given', () => {
+  const number = fromReadable('two hundred ten');
+
+  assert.equal(number, 210);
+});
+
+it('Should return 211 when \'two hundred eleven\' given', () => {
+  const number = fromReadable('two hundred eleven');
+
+  assert.equal(number, 211);
+});
+
+it('Should return 212 when \'two hundred twelve\' given', () => {
+  const number = fromReadable('two hundred twelve');
+
+  assert.equal(number, 212);
+});
+
+it('Should return 213 when \'two hundred thirteen\' given', () => {
+  const number = fromReadable('two hundred thirteen');
+
+  assert.equal(number, 213);
+});
+
+it('Should return 214 when \'two hundred fourteen\' given', () => {
+  const number = fromReadable('two hundred fourteen');
+
+  assert.equal(number, 214);
+});
+
+it('Should return 215 when \'two hundred fifteen\' given', () => {
+  const number = fromReadable('two hundred fifteen');
+
+  assert.equal(number, 215);
+});
+
+it('Should return 216 when \'two hundred sixteen\' given', () => {
+  const number = fromReadable('two hundred sixteen');
+
+  assert.equal(number, 216);
+});
+
+it('Should return 217 when \'two hundred seventeen\' given', () => {
+  const number = fromReadable('two hundred seventeen');
+
+  assert.equal(number, 217);
+});
+
+it('Should return 218 when \'two hundred eighteen\' given', () => {
+  const number = fromReadable('two hundred eighteen');
+
+  assert.equal(number, 218);
+});
+
+it('Should return 219 when \'two hundred nineteen\' given', () => {
+  const number = fromReadable('two hundred nineteen');
+
+  assert.equal(number, 219);
+});
+
+it('Should return 220 when \'two hundred twenty\' given', () => {
+  const number = fromReadable('two hundred twenty');
+
+  assert.equal(number, 220);
+});
+
+it('Should return 221 when \'two hundred twenty one\' given', () => {
+  const number = fromReadable('two hundred twenty one');
+
+  assert.equal(number, 221);
+});
+
+it('Should return 222 when \'two hundred twenty two\' given', () => {
+  const number = fromReadable('two hundred twenty two');
+
+  assert.equal(number, 222);
+});
+
+it('Should return 223 when \'two hundred twenty three\' given', () => {
+  const number = fromReadable('two hundred twenty three');
+
+  assert.equal(number, 223);
+});
+
+it('Should return 224 when \'two hundred twenty four\' given', () => {
+  const number = fromReadable('two hundred twenty four');
+
+  assert.equal(number, 224);
+});
+
+it('Should return 225 when \'two hundred twenty five\' given', () => {
+  const number = fromReadable('two hundred twenty five');
+
+  assert.equal(number, 225);
+});
+
+it('Should return 226 when \'two hundred twenty six\' given', () => {
+  const number = fromReadable('two hundred twenty six');
+
+  assert.equal(number, 226);
+});
+
+it('Should return 227 when \'two hundred twenty seven\' given', () => {
+  const number = fromReadable('two hundred twenty seven');
+
+  assert.equal(number, 227);
+});
+
+it('Should return 228 when \'two hundred twenty eight\' given', () => {
+  const number = fromReadable('two hundred twenty eight');
+
+  assert.equal(number, 228);
+});
+
+it('Should return 229 when \'two hundred twenty nine\' given', () => {
+  const number = fromReadable('two hundred twenty nine');
+
+  assert.equal(number, 229);
+});
+
+it('Should return 230 when \'two hundred thirty\' given', () => {
+  const number = fromReadable('two hundred thirty');
+
+  assert.equal(number, 230);
+});
+
+it('Should return 231 when \'two hundred thirty one\' given', () => {
+  const number = fromReadable('two hundred thirty one');
+
+  assert.equal(number, 231);
+});
+
+it('Should return 232 when \'two hundred thirty two\' given', () => {
+  const number = fromReadable('two hundred thirty two');
+
+  assert.equal(number, 232);
+});
+
+it('Should return 233 when \'two hundred thirty three\' given', () => {
+  const number = fromReadable('two hundred thirty three');
+
+  assert.equal(number, 233);
+});
+
+it('Should return 234 when \'two hundred thirty four\' given', () => {
+  const number = fromReadable('two hundred thirty four');
+
+  assert.equal(number, 234);
+});
+
+it('Should return 235 when \'two hundred thirty five\' given', () => {
+  const number = fromReadable('two hundred thirty five');
+
+  assert.equal(number, 235);
+});
+
+it('Should return 236 when \'two hundred thirty six\' given', () => {
+  const number = fromReadable('two hundred thirty six');
+
+  assert.equal(number, 236);
+});
+
+it('Should return 237 when \'two hundred thirty seven\' given', () => {
+  const number = fromReadable('two hundred thirty seven');
+
+  assert.equal(number, 237);
+});
+
+it('Should return 238 when \'two hundred thirty eight\' given', () => {
+  const number = fromReadable('two hundred thirty eight');
+
+  assert.equal(number, 238);
+});
+
+it('Should return 239 when \'two hundred thirty nine\' given', () => {
+  const number = fromReadable('two hundred thirty nine');
+
+  assert.equal(number, 239);
+});
+
+it('Should return 240 when \'two hundred forty\' given', () => {
+  const number = fromReadable('two hundred forty');
+
+  assert.equal(number, 240);
+});
+
+it('Should return 241 when \'two hundred forty one\' given', () => {
+  const number = fromReadable('two hundred forty one');
+
+  assert.equal(number, 241);
+});
+
+it('Should return 242 when \'two hundred forty two\' given', () => {
+  const number = fromReadable('two hundred forty two');
+
+  assert.equal(number, 242);
+});
+
+it('Should return 243 when \'two hundred forty three\' given', () => {
+  const number = fromReadable('two hundred forty three');
+
+  assert.equal(number, 243);
+});
+
+it('Should return 244 when \'two hundred forty four\' given', () => {
+  const number = fromReadable('two hundred forty four');
+
+  assert.equal(number, 244);
+});
+
+it('Should return 245 when \'two hundred forty five\' given', () => {
+  const number = fromReadable('two hundred forty five');
+
+  assert.equal(number, 245);
+});
+
+it('Should return 246 when \'two hundred forty six\' given', () => {
+  const number = fromReadable('two hundred forty six');
+
+  assert.equal(number, 246);
+});
+
+it('Should return 247 when \'two hundred forty seven\' given', () => {
+  const number = fromReadable('two hundred forty seven');
+
+  assert.equal(number, 247);
+});
+
+it('Should return 248 when \'two hundred forty eight\' given', () => {
+  const number = fromReadable('two hundred forty eight');
+
+  assert.equal(number, 248);
+});
+
+it('Should return 249 when \'two hundred forty nine\' given', () => {
+  const number = fromReadable('two hundred forty nine');
+
+  assert.equal(number, 249);
+});
+
+it('Should return 250 when \'two hundred fifty\' given', () => {
+  const number = fromReadable('two hundred fifty');
+
+  assert.equal(number, 250);
+});
+
+it('Should return 251 when \'two hundred fifty one\' given', () => {
+  const number = fromReadable('two hundred fifty one');
+
+  assert.equal(number, 251);
+});
+
+it('Should return 252 when \'two hundred fifty two\' given', () => {
+  const number = fromReadable('two hundred fifty two');
+
+  assert.equal(number, 252);
+});
+
+it('Should return 253 when \'two hundred fifty three\' given', () => {
+  const number = fromReadable('two hundred fifty three');
+
+  assert.equal(number, 253);
+});
+
+it('Should return 254 when \'two hundred fifty four\' given', () => {
+  const number = fromReadable('two hundred fifty four');
+
+  assert.equal(number, 254);
+});
+
+it('Should return 255 when \'two hundred fifty five\' given', () => {
+  const number = fromReadable('two hundred fifty five');
+
+  assert.equal(number, 255);
+});
+
+it('Should return 256 when \'two hundred fifty six\' given', () => {
+  const number = fromReadable('two hundred fifty six');
+
+  assert.equal(number, 256);
+});
+
+it('Should return 257 when \'two hundred fifty seven\' given', () => {
+  const number = fromReadable('two hundred fifty seven');
+
+  assert.equal(number, 257);
+});
+
+it('Should return 258 when \'two hundred fifty eight\' given', () => {
+  const number = fromReadable('two hundred fifty eight');
+
+  assert.equal(number, 258);
+});
+
+it('Should return 259 when \'two hundred fifty nine\' given', () => {
+  const number = fromReadable('two hundred fifty nine');
+
+  assert.equal(number, 259);
+});
+
+it('Should return 260 when \'two hundred sixty\' given', () => {
+  const number = fromReadable('two hundred sixty');
+
+  assert.equal(number, 260);
+});
+
+it('Should return 261 when \'two hundred sixty one\' given', () => {
+  const number = fromReadable('two hundred sixty one');
+
+  assert.equal(number, 261);
+});
+
+it('Should return 262 when \'two hundred sixty two\' given', () => {
+  const number = fromReadable('two hundred sixty two');
+
+  assert.equal(number, 262);
+});
+
+it('Should return 263 when \'two hundred sixty three\' given', () => {
+  const number = fromReadable('two hundred sixty three');
+
+  assert.equal(number, 263);
+});
+
+it('Should return 264 when \'two hundred sixty four\' given', () => {
+  const number = fromReadable('two hundred sixty four');
+
+  assert.equal(number, 264);
+});
+
+it('Should return 265 when \'two hundred sixty five\' given', () => {
+  const number = fromReadable('two hundred sixty five');
+
+  assert.equal(number, 265);
+});
+
+it('Should return 266 when \'two hundred sixty six\' given', () => {
+  const number = fromReadable('two hundred sixty six');
+
+  assert.equal(number, 266);
+});
+
+it('Should return 267 when \'two hundred sixty seven\' given', () => {
+  const number = fromReadable('two hundred sixty seven');
+
+  assert.equal(number, 267);
+});
+
+it('Should return 268 when \'two hundred sixty eight\' given', () => {
+  const number = fromReadable('two hundred sixty eight');
+
+  assert.equal(number, 268);
+});
+
+it('Should return 269 when \'two hundred sixty nine\' given', () => {
+  const number = fromReadable('two hundred sixty nine');
+
+  assert.equal(number, 269);
+});
+
+it('Should return 270 when \'two hundred seventy\' given', () => {
+  const number = fromReadable('two hundred seventy');
+
+  assert.equal(number, 270);
+});
+
+it('Should return 271 when \'two hundred seventy one\' given', () => {
+  const number = fromReadable('two hundred seventy one');
+
+  assert.equal(number, 271);
+});
+
+it('Should return 272 when \'two hundred seventy two\' given', () => {
+  const number = fromReadable('two hundred seventy two');
+
+  assert.equal(number, 272);
+});
+
+it('Should return 273 when \'two hundred seventy three\' given', () => {
+  const number = fromReadable('two hundred seventy three');
+
+  assert.equal(number, 273);
+});
+
+it('Should return 274 when \'two hundred seventy four\' given', () => {
+  const number = fromReadable('two hundred seventy four');
+
+  assert.equal(number, 274);
+});
+
+it('Should return 275 when \'two hundred seventy five\' given', () => {
+  const number = fromReadable('two hundred seventy five');
+
+  assert.equal(number, 275);
+});
+
+it('Should return 276 when \'two hundred seventy six\' given', () => {
+  const number = fromReadable('two hundred seventy six');
+
+  assert.equal(number, 276);
+});
+
+it('Should return 277 when \'two hundred seventy seven\' given', () => {
+  const number = fromReadable('two hundred seventy seven');
+
+  assert.equal(number, 277);
+});
+
+it('Should return 278 when \'two hundred seventy eight\' given', () => {
+  const number = fromReadable('two hundred seventy eight');
+
+  assert.equal(number, 278);
+});
+
+it('Should return 279 when \'two hundred seventy nine\' given', () => {
+  const number = fromReadable('two hundred seventy nine');
+
+  assert.equal(number, 279);
+});
+
+it('Should return 280 when \'two hundred eighty\' given', () => {
+  const number = fromReadable('two hundred eighty');
+
+  assert.equal(number, 280);
+});
+
+it('Should return 281 when \'two hundred eighty one\' given', () => {
+  const number = fromReadable('two hundred eighty one');
+
+  assert.equal(number, 281);
+});
+
+it('Should return 282 when \'two hundred eighty two\' given', () => {
+  const number = fromReadable('two hundred eighty two');
+
+  assert.equal(number, 282);
+});
+
+it('Should return 283 when \'two hundred eighty three\' given', () => {
+  const number = fromReadable('two hundred eighty three');
+
+  assert.equal(number, 283);
+});
+
+it('Should return 284 when \'two hundred eighty four\' given', () => {
+  const number = fromReadable('two hundred eighty four');
+
+  assert.equal(number, 284);
+});
+
+it('Should return 285 when \'two hundred eighty five\' given', () => {
+  const number = fromReadable('two hundred eighty five');
+
+  assert.equal(number, 285);
+});
+
+it('Should return 286 when \'two hundred eighty six\' given', () => {
+  const number = fromReadable('two hundred eighty six');
+
+  assert.equal(number, 286);
+});
+
+it('Should return 287 when \'two hundred eighty seven\' given', () => {
+  const number = fromReadable('two hundred eighty seven');
+
+  assert.equal(number, 287);
+});
+
+it('Should return 288 when \'two hundred eighty eight\' given', () => {
+  const number = fromReadable('two hundred eighty eight');
+
+  assert.equal(number, 288);
+});
+
+it('Should return 289 when \'two hundred eighty nine\' given', () => {
+  const number = fromReadable('two hundred eighty nine');
+
+  assert.equal(number, 289);
+});
+
+it('Should return 290 when \'two hundred ninety\' given', () => {
+  const number = fromReadable('two hundred ninety');
+
+  assert.equal(number, 290);
+});
+
+it('Should return 291 when \'two hundred ninety one\' given', () => {
+  const number = fromReadable('two hundred ninety one');
+
+  assert.equal(number, 291);
+});
+
+it('Should return 292 when \'two hundred ninety two\' given', () => {
+  const number = fromReadable('two hundred ninety two');
+
+  assert.equal(number, 292);
+});
+
+it('Should return 293 when \'two hundred ninety three\' given', () => {
+  const number = fromReadable('two hundred ninety three');
+
+  assert.equal(number, 293);
+});
+
+it('Should return 294 when \'two hundred ninety four\' given', () => {
+  const number = fromReadable('two hundred ninety four');
+
+  assert.equal(number, 294);
+});
+
+it('Should return 295 when \'two hundred ninety five\' given', () => {
+  const number = fromReadable('two hundred ninety five');
+
+  assert.equal(number, 295);
+});
+
+it('Should return 296 when \'two hundred ninety six\' given', () => {
+  const number = fromReadable('two hundred ninety six');
+
+  assert.equal(number, 296);
+});
+
+it('Should return 297 when \'two hundred ninety seven\' given', () => {
+  const number = fromReadable('two hundred ninety seven');
+
+  assert.equal(number, 297);
+});
+
+it('Should return 298 when \'two hundred ninety eight\' given', () => {
+  const number = fromReadable('two hundred ninety eight');
+
+  assert.equal(number, 298);
+});
+
+it('Should return 299 when \'two hundred ninety nine\' given', () => {
+  const number = fromReadable('two hundred ninety nine');
+
+  assert.equal(number, 299);
+});
+
+it('Should return 300 when \'three hundred\' given', () => {
+  const number = fromReadable('three hundred');
+
+  assert.equal(number, 300);
+});
+
+it('Should return 301 when \'three hundred one\' given', () => {
+  const number = fromReadable('three hundred one');
+
+  assert.equal(number, 301);
+});
+
+it('Should return 302 when \'three hundred two\' given', () => {
+  const number = fromReadable('three hundred two');
+
+  assert.equal(number, 302);
+});
+
+it('Should return 303 when \'three hundred three\' given', () => {
+  const number = fromReadable('three hundred three');
+
+  assert.equal(number, 303);
+});
+
+it('Should return 304 when \'three hundred four\' given', () => {
+  const number = fromReadable('three hundred four');
+
+  assert.equal(number, 304);
+});
+
+it('Should return 305 when \'three hundred five\' given', () => {
+  const number = fromReadable('three hundred five');
+
+  assert.equal(number, 305);
+});
+
+it('Should return 306 when \'three hundred six\' given', () => {
+  const number = fromReadable('three hundred six');
+
+  assert.equal(number, 306);
+});
+
+it('Should return 307 when \'three hundred seven\' given', () => {
+  const number = fromReadable('three hundred seven');
+
+  assert.equal(number, 307);
+});
+
+it('Should return 308 when \'three hundred eight\' given', () => {
+  const number = fromReadable('three hundred eight');
+
+  assert.equal(number, 308);
+});
+
+it('Should return 309 when \'three hundred nine\' given', () => {
+  const number = fromReadable('three hundred nine');
+
+  assert.equal(number, 309);
+});
+
+it('Should return 310 when \'three hundred ten\' given', () => {
+  const number = fromReadable('three hundred ten');
+
+  assert.equal(number, 310);
+});
+
+it('Should return 311 when \'three hundred eleven\' given', () => {
+  const number = fromReadable('three hundred eleven');
+
+  assert.equal(number, 311);
+});
+
+it('Should return 312 when \'three hundred twelve\' given', () => {
+  const number = fromReadable('three hundred twelve');
+
+  assert.equal(number, 312);
+});
+
+it('Should return 313 when \'three hundred thirteen\' given', () => {
+  const number = fromReadable('three hundred thirteen');
+
+  assert.equal(number, 313);
+});
+
+it('Should return 314 when \'three hundred fourteen\' given', () => {
+  const number = fromReadable('three hundred fourteen');
+
+  assert.equal(number, 314);
+});
+
+it('Should return 315 when \'three hundred fifteen\' given', () => {
+  const number = fromReadable('three hundred fifteen');
+
+  assert.equal(number, 315);
+});
+
+it('Should return 316 when \'three hundred sixteen\' given', () => {
+  const number = fromReadable('three hundred sixteen');
+
+  assert.equal(number, 316);
+});
+
+it('Should return 317 when \'three hundred seventeen\' given', () => {
+  const number = fromReadable('three hundred seventeen');
+
+  assert.equal(number, 317);
+});
+
+it('Should return 318 when \'three hundred eighteen\' given', () => {
+  const number = fromReadable('three hundred eighteen');
+
+  assert.equal(number, 318);
+});
+
+it('Should return 319 when \'three hundred nineteen\' given', () => {
+  const number = fromReadable('three hundred nineteen');
+
+  assert.equal(number, 319);
+});
+
+it('Should return 320 when \'three hundred twenty\' given', () => {
+  const number = fromReadable('three hundred twenty');
+
+  assert.equal(number, 320);
+});
+
+it('Should return 321 when \'three hundred twenty one\' given', () => {
+  const number = fromReadable('three hundred twenty one');
+
+  assert.equal(number, 321);
+});
+
+it('Should return 322 when \'three hundred twenty two\' given', () => {
+  const number = fromReadable('three hundred twenty two');
+
+  assert.equal(number, 322);
+});
+
+it('Should return 323 when \'three hundred twenty three\' given', () => {
+  const number = fromReadable('three hundred twenty three');
+
+  assert.equal(number, 323);
+});
+
+it('Should return 324 when \'three hundred twenty four\' given', () => {
+  const number = fromReadable('three hundred twenty four');
+
+  assert.equal(number, 324);
+});
+
+it('Should return 325 when \'three hundred twenty five\' given', () => {
+  const number = fromReadable('three hundred twenty five');
+
+  assert.equal(number, 325);
+});
+
+it('Should return 326 when \'three hundred twenty six\' given', () => {
+  const number = fromReadable('three hundred twenty six');
+
+  assert.equal(number, 326);
+});
+
+it('Should return 327 when \'three hundred twenty seven\' given', () => {
+  const number = fromReadable('three hundred twenty seven');
+
+  assert.equal(number, 327);
+});
+
+it('Should return 328 when \'three hundred twenty eight\' given', () => {
+  const number = fromReadable('three hundred twenty eight');
+
+  assert.equal(number, 328);
+});
+
+it('Should return 329 when \'three hundred twenty nine\' given', () => {
+  const number = fromReadable('three hundred twenty nine');
+
+  assert.equal(number, 329);
+});
+
+it('Should return 330 when \'three hundred thirty\' given', () => {
+  const number = fromReadable('three hundred thirty');
+
+  assert.equal(number, 330);
+});
+
+it('Should return 331 when \'three hundred thirty one\' given', () => {
+  const number = fromReadable('three hundred thirty one');
+
+  assert.equal(number, 331);
+});
+
+it('Should return 332 when \'three hundred thirty two\' given', () => {
+  const number = fromReadable('three hundred thirty two');
+
+  assert.equal(number, 332);
+});
+
+it('Should return 333 when \'three hundred thirty three\' given', () => {
+  const number = fromReadable('three hundred thirty three');
+
+  assert.equal(number, 333);
+});
+
+it('Should return 334 when \'three hundred thirty four\' given', () => {
+  const number = fromReadable('three hundred thirty four');
+
+  assert.equal(number, 334);
+});
+
+it('Should return 335 when \'three hundred thirty five\' given', () => {
+  const number = fromReadable('three hundred thirty five');
+
+  assert.equal(number, 335);
+});
+
+it('Should return 336 when \'three hundred thirty six\' given', () => {
+  const number = fromReadable('three hundred thirty six');
+
+  assert.equal(number, 336);
+});
+
+it('Should return 337 when \'three hundred thirty seven\' given', () => {
+  const number = fromReadable('three hundred thirty seven');
+
+  assert.equal(number, 337);
+});
+
+it('Should return 338 when \'three hundred thirty eight\' given', () => {
+  const number = fromReadable('three hundred thirty eight');
+
+  assert.equal(number, 338);
+});
+
+it('Should return 339 when \'three hundred thirty nine\' given', () => {
+  const number = fromReadable('three hundred thirty nine');
+
+  assert.equal(number, 339);
+});
+
+it('Should return 340 when \'three hundred forty\' given', () => {
+  const number = fromReadable('three hundred forty');
+
+  assert.equal(number, 340);
+});
+
+it('Should return 341 when \'three hundred forty one\' given', () => {
+  const number = fromReadable('three hundred forty one');
+
+  assert.equal(number, 341);
+});
+
+it('Should return 342 when \'three hundred forty two\' given', () => {
+  const number = fromReadable('three hundred forty two');
+
+  assert.equal(number, 342);
+});
+
+it('Should return 343 when \'three hundred forty three\' given', () => {
+  const number = fromReadable('three hundred forty three');
+
+  assert.equal(number, 343);
+});
+
+it('Should return 344 when \'three hundred forty four\' given', () => {
+  const number = fromReadable('three hundred forty four');
+
+  assert.equal(number, 344);
+});
+
+it('Should return 345 when \'three hundred forty five\' given', () => {
+  const number = fromReadable('three hundred forty five');
+
+  assert.equal(number, 345);
+});
+
+it('Should return 346 when \'three hundred forty six\' given', () => {
+  const number = fromReadable('three hundred forty six');
+
+  assert.equal(number, 346);
+});
+
+it('Should return 347 when \'three hundred forty seven\' given', () => {
+  const number = fromReadable('three hundred forty seven');
+
+  assert.equal(number, 347);
+});
+
+it('Should return 348 when \'three hundred forty eight\' given', () => {
+  const number = fromReadable('three hundred forty eight');
+
+  assert.equal(number, 348);
+});
+
+it('Should return 349 when \'three hundred forty nine\' given', () => {
+  const number = fromReadable('three hundred forty nine');
+
+  assert.equal(number, 349);
+});
+
+it('Should return 350 when \'three hundred fifty\' given', () => {
+  const number = fromReadable('three hundred fifty');
+
+  assert.equal(number, 350);
+});
+
+it('Should return 351 when \'three hundred fifty one\' given', () => {
+  const number = fromReadable('three hundred fifty one');
+
+  assert.equal(number, 351);
+});
+
+it('Should return 352 when \'three hundred fifty two\' given', () => {
+  const number = fromReadable('three hundred fifty two');
+
+  assert.equal(number, 352);
+});
+
+it('Should return 353 when \'three hundred fifty three\' given', () => {
+  const number = fromReadable('three hundred fifty three');
+
+  assert.equal(number, 353);
+});
+
+it('Should return 354 when \'three hundred fifty four\' given', () => {
+  const number = fromReadable('three hundred fifty four');
+
+  assert.equal(number, 354);
+});
+
+it('Should return 355 when \'three hundred fifty five\' given', () => {
+  const number = fromReadable('three hundred fifty five');
+
+  assert.equal(number, 355);
+});
+
+it('Should return 356 when \'three hundred fifty six\' given', () => {
+  const number = fromReadable('three hundred fifty six');
+
+  assert.equal(number, 356);
+});
+
+it('Should return 357 when \'three hundred fifty seven\' given', () => {
+  const number = fromReadable('three hundred fifty seven');
+
+  assert.equal(number, 357);
+});
+
+it('Should return 358 when \'three hundred fifty eight\' given', () => {
+  const number = fromReadable('three hundred fifty eight');
+
+  assert.equal(number, 358);
+});
+
+it('Should return 359 when \'three hundred fifty nine\' given', () => {
+  const number = fromReadable('three hundred fifty nine');
+
+  assert.equal(number, 359);
+});
+
+it('Should return 360 when \'three hundred sixty\' given', () => {
+  const number = fromReadable('three hundred sixty');
+
+  assert.equal(number, 360);
+});
+
+it('Should return 361 when \'three hundred sixty one\' given', () => {
+  const number = fromReadable('three hundred sixty one');
+
+  assert.equal(number, 361);
+});
+
+it('Should return 362 when \'three hundred sixty two\' given', () => {
+  const number = fromReadable('three hundred sixty two');
+
+  assert.equal(number, 362);
+});
+
+it('Should return 363 when \'three hundred sixty three\' given', () => {
+  const number = fromReadable('three hundred sixty three');
+
+  assert.equal(number, 363);
+});
+
+it('Should return 364 when \'three hundred sixty four\' given', () => {
+  const number = fromReadable('three hundred sixty four');
+
+  assert.equal(number, 364);
+});
+
+it('Should return 365 when \'three hundred sixty five\' given', () => {
+  const number = fromReadable('three hundred sixty five');
+
+  assert.equal(number, 365);
+});
+
+it('Should return 366 when \'three hundred sixty six\' given', () => {
+  const number = fromReadable('three hundred sixty six');
+
+  assert.equal(number, 366);
+});
+
+it('Should return 367 when \'three hundred sixty seven\' given', () => {
+  const number = fromReadable('three hundred sixty seven');
+
+  assert.equal(number, 367);
+});
+
+it('Should return 368 when \'three hundred sixty eight\' given', () => {
+  const number = fromReadable('three hundred sixty eight');
+
+  assert.equal(number, 368);
+});
+
+it('Should return 369 when \'three hundred sixty nine\' given', () => {
+  const number = fromReadable('three hundred sixty nine');
+
+  assert.equal(number, 369);
+});
+
+it('Should return 370 when \'three hundred seventy\' given', () => {
+  const number = fromReadable('three hundred seventy');
+
+  assert.equal(number, 370);
+});
+
+it('Should return 371 when \'three hundred seventy one\' given', () => {
+  const number = fromReadable('three hundred seventy one');
+
+  assert.equal(number, 371);
+});
+
+it('Should return 372 when \'three hundred seventy two\' given', () => {
+  const number = fromReadable('three hundred seventy two');
+
+  assert.equal(number, 372);
+});
+
+it('Should return 373 when \'three hundred seventy three\' given', () => {
+  const number = fromReadable('three hundred seventy three');
+
+  assert.equal(number, 373);
+});
+
+it('Should return 374 when \'three hundred seventy four\' given', () => {
+  const number = fromReadable('three hundred seventy four');
+
+  assert.equal(number, 374);
+});
+
+it('Should return 375 when \'three hundred seventy five\' given', () => {
+  const number = fromReadable('three hundred seventy five');
+
+  assert.equal(number, 375);
+});
+
+it('Should return 376 when \'three hundred seventy six\' given', () => {
+  const number = fromReadable('three hundred seventy six');
+
+  assert.equal(number, 376);
+});
+
+it('Should return 377 when \'three hundred seventy seven\' given', () => {
+  const number = fromReadable('three hundred seventy seven');
+
+  assert.equal(number, 377);
+});
+
+it('Should return 378 when \'three hundred seventy eight\' given', () => {
+  const number = fromReadable('three hundred seventy eight');
+
+  assert.equal(number, 378);
+});
+
+it('Should return 379 when \'three hundred seventy nine\' given', () => {
+  const number = fromReadable('three hundred seventy nine');
+
+  assert.equal(number, 379);
+});
+
+it('Should return 380 when \'three hundred eighty\' given', () => {
+  const number = fromReadable('three hundred eighty');
+
+  assert.equal(number, 380);
+});
+
+it('Should return 381 when \'three hundred eighty one\' given', () => {
+  const number = fromReadable('three hundred eighty one');
+
+  assert.equal(number, 381);
+});
+
+it('Should return 382 when \'three hundred eighty two\' given', () => {
+  const number = fromReadable('three hundred eighty two');
+
+  assert.equal(number, 382);
+});
+
+it('Should return 383 when \'three hundred eighty three\' given', () => {
+  const number = fromReadable('three hundred eighty three');
+
+  assert.equal(number, 383);
+});
+
+it('Should return 384 when \'three hundred eighty four\' given', () => {
+  const number = fromReadable('three hundred eighty four');
+
+  assert.equal(number, 384);
+});
+
+it('Should return 385 when \'three hundred eighty five\' given', () => {
+  const number = fromReadable('three hundred eighty five');
+
+  assert.equal(number, 385);
+});
+
+it('Should return 386 when \'three hundred eighty six\' given', () => {
+  const number = fromReadable('three hundred eighty six');
+
+  assert.equal(number, 386);
+});
+
+it('Should return 387 when \'three hundred eighty seven\' given', () => {
+  const number = fromReadable('three hundred eighty seven');
+
+  assert.equal(number, 387);
+});
+
+it('Should return 388 when \'three hundred eighty eight\' given', () => {
+  const number = fromReadable('three hundred eighty eight');
+
+  assert.equal(number, 388);
+});
+
+it('Should return 389 when \'three hundred eighty nine\' given', () => {
+  const number = fromReadable('three hundred eighty nine');
+
+  assert.equal(number, 389);
+});
+
+it('Should return 390 when \'three hundred ninety\' given', () => {
+  const number = fromReadable('three hundred ninety');
+
+  assert.equal(number, 390);
+});
+
+it('Should return 391 when \'three hundred ninety one\' given', () => {
+  const number = fromReadable('three hundred ninety one');
+
+  assert.equal(number, 391);
+});
+
+it('Should return 392 when \'three hundred ninety two\' given', () => {
+  const number = fromReadable('three hundred ninety two');
+
+  assert.equal(number, 392);
+});
+
+it('Should return 393 when \'three hundred ninety three\' given', () => {
+  const number = fromReadable('three hundred ninety three');
+
+  assert.equal(number, 393);
+});
+
+it('Should return 394 when \'three hundred ninety four\' given', () => {
+  const number = fromReadable('three hundred ninety four');
+
+  assert.equal(number, 394);
+});
+
+it('Should return 395 when \'three hundred ninety five\' given', () => {
+  const number = fromReadable('three hundred ninety five');
+
+  assert.equal(number, 395);
+});
+
+it('Should return 396 when \'three hundred ninety six\' given', () => {
+  const number = fromReadable('three hundred ninety six');
+
+  assert.equal(number, 396);
+});
+
+it('Should return 397 when \'three hundred ninety seven\' given', () => {
+  const number = fromReadable('three hundred ninety seven');
+
+  assert.equal(number, 397);
+});
+
+it('Should return 398 when \'three hundred ninety eight\' given', () => {
+  const number = fromReadable('three hundred ninety eight');
+
+  assert.equal(number, 398);
+});
+
+it('Should return 399 when \'three hundred ninety nine\' given', () => {
+  const number = fromReadable('three hundred ninety nine');
+
+  assert.equal(number, 399);
+});
+
+it('Should return 400 when \'four hundred\' given', () => {
+  const number = fromReadable('four hundred');
+
+  assert.equal(number, 400);
+});
+
+it('Should return 401 when \'four hundred one\' given', () => {
+  const number = fromReadable('four hundred one');
+
+  assert.equal(number, 401);
+});
+
+it('Should return 402 when \'four hundred two\' given', () => {
+  const number = fromReadable('four hundred two');
+
+  assert.equal(number, 402);
+});
+
+it('Should return 403 when \'four hundred three\' given', () => {
+  const number = fromReadable('four hundred three');
+
+  assert.equal(number, 403);
+});
+
+it('Should return 404 when \'four hundred four\' given', () => {
+  const number = fromReadable('four hundred four');
+
+  assert.equal(number, 404);
+});
+
+it('Should return 405 when \'four hundred five\' given', () => {
+  const number = fromReadable('four hundred five');
+
+  assert.equal(number, 405);
+});
+
+it('Should return 406 when \'four hundred six\' given', () => {
+  const number = fromReadable('four hundred six');
+
+  assert.equal(number, 406);
+});
+
+it('Should return 407 when \'four hundred seven\' given', () => {
+  const number = fromReadable('four hundred seven');
+
+  assert.equal(number, 407);
+});
+
+it('Should return 408 when \'four hundred eight\' given', () => {
+  const number = fromReadable('four hundred eight');
+
+  assert.equal(number, 408);
+});
+
+it('Should return 409 when \'four hundred nine\' given', () => {
+  const number = fromReadable('four hundred nine');
+
+  assert.equal(number, 409);
+});
+
+it('Should return 410 when \'four hundred ten\' given', () => {
+  const number = fromReadable('four hundred ten');
+
+  assert.equal(number, 410);
+});
+
+it('Should return 411 when \'four hundred eleven\' given', () => {
+  const number = fromReadable('four hundred eleven');
+
+  assert.equal(number, 411);
+});
+
+it('Should return 412 when \'four hundred twelve\' given', () => {
+  const number = fromReadable('four hundred twelve');
+
+  assert.equal(number, 412);
+});
+
+it('Should return 413 when \'four hundred thirteen\' given', () => {
+  const number = fromReadable('four hundred thirteen');
+
+  assert.equal(number, 413);
+});
+
+it('Should return 414 when \'four hundred fourteen\' given', () => {
+  const number = fromReadable('four hundred fourteen');
+
+  assert.equal(number, 414);
+});
+
+it('Should return 415 when \'four hundred fifteen\' given', () => {
+  const number = fromReadable('four hundred fifteen');
+
+  assert.equal(number, 415);
+});
+
+it('Should return 416 when \'four hundred sixteen\' given', () => {
+  const number = fromReadable('four hundred sixteen');
+
+  assert.equal(number, 416);
+});
+
+it('Should return 417 when \'four hundred seventeen\' given', () => {
+  const number = fromReadable('four hundred seventeen');
+
+  assert.equal(number, 417);
+});
+
+it('Should return 418 when \'four hundred eighteen\' given', () => {
+  const number = fromReadable('four hundred eighteen');
+
+  assert.equal(number, 418);
+});
+
+it('Should return 419 when \'four hundred nineteen\' given', () => {
+  const number = fromReadable('four hundred nineteen');
+
+  assert.equal(number, 419);
+});
+
+it('Should return 420 when \'four hundred twenty\' given', () => {
+  const number = fromReadable('four hundred twenty');
+
+  assert.equal(number, 420);
+});
+
+it('Should return 421 when \'four hundred twenty one\' given', () => {
+  const number = fromReadable('four hundred twenty one');
+
+  assert.equal(number, 421);
+});
+
+it('Should return 422 when \'four hundred twenty two\' given', () => {
+  const number = fromReadable('four hundred twenty two');
+
+  assert.equal(number, 422);
+});
+
+it('Should return 423 when \'four hundred twenty three\' given', () => {
+  const number = fromReadable('four hundred twenty three');
+
+  assert.equal(number, 423);
+});
+
+it('Should return 424 when \'four hundred twenty four\' given', () => {
+  const number = fromReadable('four hundred twenty four');
+
+  assert.equal(number, 424);
+});
+
+it('Should return 425 when \'four hundred twenty five\' given', () => {
+  const number = fromReadable('four hundred twenty five');
+
+  assert.equal(number, 425);
+});
+
+it('Should return 426 when \'four hundred twenty six\' given', () => {
+  const number = fromReadable('four hundred twenty six');
+
+  assert.equal(number, 426);
+});
+
+it('Should return 427 when \'four hundred twenty seven\' given', () => {
+  const number = fromReadable('four hundred twenty seven');
+
+  assert.equal(number, 427);
+});
+
+it('Should return 428 when \'four hundred twenty eight\' given', () => {
+  const number = fromReadable('four hundred twenty eight');
+
+  assert.equal(number, 428);
+});
+
+it('Should return 429 when \'four hundred twenty nine\' given', () => {
+  const number = fromReadable('four hundred twenty nine');
+
+  assert.equal(number, 429);
+});
+
+it('Should return 430 when \'four hundred thirty\' given', () => {
+  const number = fromReadable('four hundred thirty');
+
+  assert.equal(number, 430);
+});
+
+it('Should return 431 when \'four hundred thirty one\' given', () => {
+  const number = fromReadable('four hundred thirty one');
+
+  assert.equal(number, 431);
+});
+
+it('Should return 432 when \'four hundred thirty two\' given', () => {
+  const number = fromReadable('four hundred thirty two');
+
+  assert.equal(number, 432);
+});
+
+it('Should return 433 when \'four hundred thirty three\' given', () => {
+  const number = fromReadable('four hundred thirty three');
+
+  assert.equal(number, 433);
+});
+
+it('Should return 434 when \'four hundred thirty four\' given', () => {
+  const number = fromReadable('four hundred thirty four');
+
+  assert.equal(number, 434);
+});
+
+it('Should return 435 when \'four hundred thirty five\' given', () => {
+  const number = fromReadable('four hundred thirty five');
+
+  assert.equal(number, 435);
+});
+
+it('Should return 436 when \'four hundred thirty six\' given', () => {
+  const number = fromReadable('four hundred thirty six');
+
+  assert.equal(number, 436);
+});
+
+it('Should return 437 when \'four hundred thirty seven\' given', () => {
+  const number = fromReadable('four hundred thirty seven');
+
+  assert.equal(number, 437);
+});
+
+it('Should return 438 when \'four hundred thirty eight\' given', () => {
+  const number = fromReadable('four hundred thirty eight');
+
+  assert.equal(number, 438);
+});
+
+it('Should return 439 when \'four hundred thirty nine\' given', () => {
+  const number = fromReadable('four hundred thirty nine');
+
+  assert.equal(number, 439);
+});
+
+it('Should return 440 when \'four hundred forty\' given', () => {
+  const number = fromReadable('four hundred forty');
+
+  assert.equal(number, 440);
+});
+
+it('Should return 441 when \'four hundred forty one\' given', () => {
+  const number = fromReadable('four hundred forty one');
+
+  assert.equal(number, 441);
+});
+
+it('Should return 442 when \'four hundred forty two\' given', () => {
+  const number = fromReadable('four hundred forty two');
+
+  assert.equal(number, 442);
+});
+
+it('Should return 443 when \'four hundred forty three\' given', () => {
+  const number = fromReadable('four hundred forty three');
+
+  assert.equal(number, 443);
+});
+
+it('Should return 444 when \'four hundred forty four\' given', () => {
+  const number = fromReadable('four hundred forty four');
+
+  assert.equal(number, 444);
+});
+
+it('Should return 445 when \'four hundred forty five\' given', () => {
+  const number = fromReadable('four hundred forty five');
+
+  assert.equal(number, 445);
+});
+
+it('Should return 446 when \'four hundred forty six\' given', () => {
+  const number = fromReadable('four hundred forty six');
+
+  assert.equal(number, 446);
+});
+
+it('Should return 447 when \'four hundred forty seven\' given', () => {
+  const number = fromReadable('four hundred forty seven');
+
+  assert.equal(number, 447);
+});
+
+it('Should return 448 when \'four hundred forty eight\' given', () => {
+  const number = fromReadable('four hundred forty eight');
+
+  assert.equal(number, 448);
+});
+
+it('Should return 449 when \'four hundred forty nine\' given', () => {
+  const number = fromReadable('four hundred forty nine');
+
+  assert.equal(number, 449);
+});
+
+it('Should return 450 when \'four hundred fifty\' given', () => {
+  const number = fromReadable('four hundred fifty');
+
+  assert.equal(number, 450);
+});
+
+it('Should return 451 when \'four hundred fifty one\' given', () => {
+  const number = fromReadable('four hundred fifty one');
+
+  assert.equal(number, 451);
+});
+
+it('Should return 452 when \'four hundred fifty two\' given', () => {
+  const number = fromReadable('four hundred fifty two');
+
+  assert.equal(number, 452);
+});
+
+it('Should return 453 when \'four hundred fifty three\' given', () => {
+  const number = fromReadable('four hundred fifty three');
+
+  assert.equal(number, 453);
+});
+
+it('Should return 454 when \'four hundred fifty four\' given', () => {
+  const number = fromReadable('four hundred fifty four');
+
+  assert.equal(number, 454);
+});
+
+it('Should return 455 when \'four hundred fifty five\' given', () => {
+  const number = fromReadable('four hundred fifty five');
+
+  assert.equal(number, 455);
+});
+
+it('Should return 456 when \'four hundred fifty six\' given', () => {
+  const number = fromReadable('four hundred fifty six');
+
+  assert.equal(number, 456);
+});
+
+it('Should return 457 when \'four hundred fifty seven\' given', () => {
+  const number = fromReadable('four hundred fifty seven');
+
+  assert.equal(number, 457);
+});
+
+it('Should return 458 when \'four hundred fifty eight\' given', () => {
+  const number = fromReadable('four hundred fifty eight');
+
+  assert.equal(number, 458);
+});
+
+it('Should return 459 when \'four hundred fifty nine\' given', () => {
+  const number = fromReadable('four hundred fifty nine');
+
+  assert.equal(number, 459);
+});
+
+it('Should return 460 when \'four hundred sixty\' given', () => {
+  const number = fromReadable('four hundred sixty');
+
+  assert.equal(number, 460);
+});
+
+it('Should return 461 when \'four hundred sixty one\' given', () => {
+  const number = fromReadable('four hundred sixty one');
+
+  assert.equal(number, 461);
+});
+
+it('Should return 462 when \'four hundred sixty two\' given', () => {
+  const number = fromReadable('four hundred sixty two');
+
+  assert.equal(number, 462);
+});
+
+it('Should return 463 when \'four hundred sixty three\' given', () => {
+  const number = fromReadable('four hundred sixty three');
+
+  assert.equal(number, 463);
+});
+
+it('Should return 464 when \'four hundred sixty four\' given', () => {
+  const number = fromReadable('four hundred sixty four');
+
+  assert.equal(number, 464);
+});
+
+it('Should return 465 when \'four hundred sixty five\' given', () => {
+  const number = fromReadable('four hundred sixty five');
+
+  assert.equal(number, 465);
+});
+
+it('Should return 466 when \'four hundred sixty six\' given', () => {
+  const number = fromReadable('four hundred sixty six');
+
+  assert.equal(number, 466);
+});
+
+it('Should return 467 when \'four hundred sixty seven\' given', () => {
+  const number = fromReadable('four hundred sixty seven');
+
+  assert.equal(number, 467);
+});
+
+it('Should return 468 when \'four hundred sixty eight\' given', () => {
+  const number = fromReadable('four hundred sixty eight');
+
+  assert.equal(number, 468);
+});
+
+it('Should return 469 when \'four hundred sixty nine\' given', () => {
+  const number = fromReadable('four hundred sixty nine');
+
+  assert.equal(number, 469);
+});
+
+it('Should return 470 when \'four hundred seventy\' given', () => {
+  const number = fromReadable('four hundred seventy');
+
+  assert.equal(number, 470);
+});
+
+it('Should return 471 when \'four hundred seventy one\' given', () => {
+  const number = fromReadable('four hundred seventy one');
+
+  assert.equal(number, 471);
+});
+
+it('Should return 472 when \'four hundred seventy two\' given', () => {
+  const number = fromReadable('four hundred seventy two');
+
+  assert.equal(number, 472);
+});
+
+it('Should return 473 when \'four hundred seventy three\' given', () => {
+  const number = fromReadable('four hundred seventy three');
+
+  assert.equal(number, 473);
+});
+
+it('Should return 474 when \'four hundred seventy four\' given', () => {
+  const number = fromReadable('four hundred seventy four');
+
+  assert.equal(number, 474);
+});
+
+it('Should return 475 when \'four hundred seventy five\' given', () => {
+  const number = fromReadable('four hundred seventy five');
+
+  assert.equal(number, 475);
+});
+
+it('Should return 476 when \'four hundred seventy six\' given', () => {
+  const number = fromReadable('four hundred seventy six');
+
+  assert.equal(number, 476);
+});
+
+it('Should return 477 when \'four hundred seventy seven\' given', () => {
+  const number = fromReadable('four hundred seventy seven');
+
+  assert.equal(number, 477);
+});
+
+it('Should return 478 when \'four hundred seventy eight\' given', () => {
+  const number = fromReadable('four hundred seventy eight');
+
+  assert.equal(number, 478);
+});
+
+it('Should return 479 when \'four hundred seventy nine\' given', () => {
+  const number = fromReadable('four hundred seventy nine');
+
+  assert.equal(number, 479);
+});
+
+it('Should return 480 when \'four hundred eighty\' given', () => {
+  const number = fromReadable('four hundred eighty');
+
+  assert.equal(number, 480);
+});
+
+it('Should return 481 when \'four hundred eighty one\' given', () => {
+  const number = fromReadable('four hundred eighty one');
+
+  assert.equal(number, 481);
+});
+
+it('Should return 482 when \'four hundred eighty two\' given', () => {
+  const number = fromReadable('four hundred eighty two');
+
+  assert.equal(number, 482);
+});
+
+it('Should return 483 when \'four hundred eighty three\' given', () => {
+  const number = fromReadable('four hundred eighty three');
+
+  assert.equal(number, 483);
+});
+
+it('Should return 484 when \'four hundred eighty four\' given', () => {
+  const number = fromReadable('four hundred eighty four');
+
+  assert.equal(number, 484);
+});
+
+it('Should return 485 when \'four hundred eighty five\' given', () => {
+  const number = fromReadable('four hundred eighty five');
+
+  assert.equal(number, 485);
+});
+
+it('Should return 486 when \'four hundred eighty six\' given', () => {
+  const number = fromReadable('four hundred eighty six');
+
+  assert.equal(number, 486);
+});
+
+it('Should return 487 when \'four hundred eighty seven\' given', () => {
+  const number = fromReadable('four hundred eighty seven');
+
+  assert.equal(number, 487);
+});
+
+it('Should return 488 when \'four hundred eighty eight\' given', () => {
+  const number = fromReadable('four hundred eighty eight');
+
+  assert.equal(number, 488);
+});
+
+it('Should return 489 when \'four hundred eighty nine\' given', () => {
+  const number = fromReadable('four hundred eighty nine');
+
+  assert.equal(number, 489);
+});
+
+it('Should return 490 when \'four hundred ninety\' given', () => {
+  const number = fromReadable('four hundred ninety');
+
+  assert.equal(number, 490);
+});
+
+it('Should return 491 when \'four hundred ninety one\' given', () => {
+  const number = fromReadable('four hundred ninety one');
+
+  assert.equal(number, 491);
+});
+
+it('Should return 492 when \'four hundred ninety two\' given', () => {
+  const number = fromReadable('four hundred ninety two');
+
+  assert.equal(number, 492);
+});
+
+it('Should return 493 when \'four hundred ninety three\' given', () => {
+  const number = fromReadable('four hundred ninety three');
+
+  assert.equal(number, 493);
+});
+
+it('Should return 494 when \'four hundred ninety four\' given', () => {
+  const number = fromReadable('four hundred ninety four');
+
+  assert.equal(number, 494);
+});
+
+it('Should return 495 when \'four hundred ninety five\' given', () => {
+  const number = fromReadable('four hundred ninety five');
+
+  assert.equal(number, 495);
+});
+
+it('Should return 496 when \'four hundred ninety six\' given', () => {
+  const number = fromReadable('four hundred ninety six');
+
+  assert.equal(number, 496);
+});
+
+it('Should return 497 when \'four hundred ninety seven\' given', () => {
+  const number = fromReadable('four hundred ninety seven');
+
+  assert.equal(number, 497);
+});
+
+it('Should return 498 when \'four hundred ninety eight\' given', () => {
+  const number = fromReadable('four hundred ninety eight');
+
+  assert.equal(number, 498);
+});
+
+it('Should return 499 when \'four hundred ninety nine\' given', () => {
+  const number = fromReadable('four hundred ninety nine');
+
+  assert.equal(number, 499);
+});
+
+it('Should return 500 when \'five hundred\' given', () => {
+  const number = fromReadable('five hundred');
+
+  assert.equal(number, 500);
+});
+
+it('Should return 501 when \'five hundred one\' given', () => {
+  const number = fromReadable('five hundred one');
+
+  assert.equal(number, 501);
+});
+
+it('Should return 502 when \'five hundred two\' given', () => {
+  const number = fromReadable('five hundred two');
+
+  assert.equal(number, 502);
+});
+
+it('Should return 503 when \'five hundred three\' given', () => {
+  const number = fromReadable('five hundred three');
+
+  assert.equal(number, 503);
+});
+
+it('Should return 504 when \'five hundred four\' given', () => {
+  const number = fromReadable('five hundred four');
+
+  assert.equal(number, 504);
+});
+
+it('Should return 505 when \'five hundred five\' given', () => {
+  const number = fromReadable('five hundred five');
+
+  assert.equal(number, 505);
+});
+
+it('Should return 506 when \'five hundred six\' given', () => {
+  const number = fromReadable('five hundred six');
+
+  assert.equal(number, 506);
+});
+
+it('Should return 507 when \'five hundred seven\' given', () => {
+  const number = fromReadable('five hundred seven');
+
+  assert.equal(number, 507);
+});
+
+it('Should return 508 when \'five hundred eight\' given', () => {
+  const number = fromReadable('five hundred eight');
+
+  assert.equal(number, 508);
+});
+
+it('Should return 509 when \'five hundred nine\' given', () => {
+  const number = fromReadable('five hundred nine');
+
+  assert.equal(number, 509);
+});
+
+it('Should return 510 when \'five hundred ten\' given', () => {
+  const number = fromReadable('five hundred ten');
+
+  assert.equal(number, 510);
+});
+
+it('Should return 511 when \'five hundred eleven\' given', () => {
+  const number = fromReadable('five hundred eleven');
+
+  assert.equal(number, 511);
+});
+
+it('Should return 512 when \'five hundred twelve\' given', () => {
+  const number = fromReadable('five hundred twelve');
+
+  assert.equal(number, 512);
+});
+
+it('Should return 513 when \'five hundred thirteen\' given', () => {
+  const number = fromReadable('five hundred thirteen');
+
+  assert.equal(number, 513);
+});
+
+it('Should return 514 when \'five hundred fourteen\' given', () => {
+  const number = fromReadable('five hundred fourteen');
+
+  assert.equal(number, 514);
+});
+
+it('Should return 515 when \'five hundred fifteen\' given', () => {
+  const number = fromReadable('five hundred fifteen');
+
+  assert.equal(number, 515);
+});
+
+it('Should return 516 when \'five hundred sixteen\' given', () => {
+  const number = fromReadable('five hundred sixteen');
+
+  assert.equal(number, 516);
+});
+
+it('Should return 517 when \'five hundred seventeen\' given', () => {
+  const number = fromReadable('five hundred seventeen');
+
+  assert.equal(number, 517);
+});
+
+it('Should return 518 when \'five hundred eighteen\' given', () => {
+  const number = fromReadable('five hundred eighteen');
+
+  assert.equal(number, 518);
+});
+
+it('Should return 519 when \'five hundred nineteen\' given', () => {
+  const number = fromReadable('five hundred nineteen');
+
+  assert.equal(number, 519);
+});
+
+it('Should return 520 when \'five hundred twenty\' given', () => {
+  const number = fromReadable('five hundred twenty');
+
+  assert.equal(number, 520);
+});
+
+it('Should return 521 when \'five hundred twenty one\' given', () => {
+  const number = fromReadable('five hundred twenty one');
+
+  assert.equal(number, 521);
+});
+
+it('Should return 522 when \'five hundred twenty two\' given', () => {
+  const number = fromReadable('five hundred twenty two');
+
+  assert.equal(number, 522);
+});
+
+it('Should return 523 when \'five hundred twenty three\' given', () => {
+  const number = fromReadable('five hundred twenty three');
+
+  assert.equal(number, 523);
+});
+
+it('Should return 524 when \'five hundred twenty four\' given', () => {
+  const number = fromReadable('five hundred twenty four');
+
+  assert.equal(number, 524);
+});
+
+it('Should return 525 when \'five hundred twenty five\' given', () => {
+  const number = fromReadable('five hundred twenty five');
+
+  assert.equal(number, 525);
+});
+
+it('Should return 526 when \'five hundred twenty six\' given', () => {
+  const number = fromReadable('five hundred twenty six');
+
+  assert.equal(number, 526);
+});
+
+it('Should return 527 when \'five hundred twenty seven\' given', () => {
+  const number = fromReadable('five hundred twenty seven');
+
+  assert.equal(number, 527);
+});
+
+it('Should return 528 when \'five hundred twenty eight\' given', () => {
+  const number = fromReadable('five hundred twenty eight');
+
+  assert.equal(number, 528);
+});
+
+it('Should return 529 when \'five hundred twenty nine\' given', () => {
+  const number = fromReadable('five hundred twenty nine');
+
+  assert.equal(number, 529);
+});
+
+it('Should return 530 when \'five hundred thirty\' given', () => {
+  const number = fromReadable('five hundred thirty');
+
+  assert.equal(number, 530);
+});
+
+it('Should return 531 when \'five hundred thirty one\' given', () => {
+  const number = fromReadable('five hundred thirty one');
+
+  assert.equal(number, 531);
+});
+
+it('Should return 532 when \'five hundred thirty two\' given', () => {
+  const number = fromReadable('five hundred thirty two');
+
+  assert.equal(number, 532);
+});
+
+it('Should return 533 when \'five hundred thirty three\' given', () => {
+  const number = fromReadable('five hundred thirty three');
+
+  assert.equal(number, 533);
+});
+
+it('Should return 534 when \'five hundred thirty four\' given', () => {
+  const number = fromReadable('five hundred thirty four');
+
+  assert.equal(number, 534);
+});
+
+it('Should return 535 when \'five hundred thirty five\' given', () => {
+  const number = fromReadable('five hundred thirty five');
+
+  assert.equal(number, 535);
+});
+
+it('Should return 536 when \'five hundred thirty six\' given', () => {
+  const number = fromReadable('five hundred thirty six');
+
+  assert.equal(number, 536);
+});
+
+it('Should return 537 when \'five hundred thirty seven\' given', () => {
+  const number = fromReadable('five hundred thirty seven');
+
+  assert.equal(number, 537);
+});
+
+it('Should return 538 when \'five hundred thirty eight\' given', () => {
+  const number = fromReadable('five hundred thirty eight');
+
+  assert.equal(number, 538);
+});
+
+it('Should return 539 when \'five hundred thirty nine\' given', () => {
+  const number = fromReadable('five hundred thirty nine');
+
+  assert.equal(number, 539);
+});
+
+it('Should return 540 when \'five hundred forty\' given', () => {
+  const number = fromReadable('five hundred forty');
+
+  assert.equal(number, 540);
+});
+
+it('Should return 541 when \'five hundred forty one\' given', () => {
+  const number = fromReadable('five hundred forty one');
+
+  assert.equal(number, 541);
+});
+
+it('Should return 542 when \'five hundred forty two\' given', () => {
+  const number = fromReadable('five hundred forty two');
+
+  assert.equal(number, 542);
+});
+
+it('Should return 543 when \'five hundred forty three\' given', () => {
+  const number = fromReadable('five hundred forty three');
+
+  assert.equal(number, 543);
+});
+
+it('Should return 544 when \'five hundred forty four\' given', () => {
+  const number = fromReadable('five hundred forty four');
+
+  assert.equal(number, 544);
+});
+
+it('Should return 545 when \'five hundred forty five\' given', () => {
+  const number = fromReadable('five hundred forty five');
+
+  assert.equal(number, 545);
+});
+
+it('Should return 546 when \'five hundred forty six\' given', () => {
+  const number = fromReadable('five hundred forty six');
+
+  assert.equal(number, 546);
+});
+
+it('Should return 547 when \'five hundred forty seven\' given', () => {
+  const number = fromReadable('five hundred forty seven');
+
+  assert.equal(number, 547);
+});
+
+it('Should return 548 when \'five hundred forty eight\' given', () => {
+  const number = fromReadable('five hundred forty eight');
+
+  assert.equal(number, 548);
+});
+
+it('Should return 549 when \'five hundred forty nine\' given', () => {
+  const number = fromReadable('five hundred forty nine');
+
+  assert.equal(number, 549);
+});
+
+it('Should return 550 when \'five hundred fifty\' given', () => {
+  const number = fromReadable('five hundred fifty');
+
+  assert.equal(number, 550);
+});
+
+it('Should return 551 when \'five hundred fifty one\' given', () => {
+  const number = fromReadable('five hundred fifty one');
+
+  assert.equal(number, 551);
+});
+
+it('Should return 552 when \'five hundred fifty two\' given', () => {
+  const number = fromReadable('five hundred fifty two');
+
+  assert.equal(number, 552);
+});
+
+it('Should return 553 when \'five hundred fifty three\' given', () => {
+  const number = fromReadable('five hundred fifty three');
+
+  assert.equal(number, 553);
+});
+
+it('Should return 554 when \'five hundred fifty four\' given', () => {
+  const number = fromReadable('five hundred fifty four');
+
+  assert.equal(number, 554);
+});
+
+it('Should return 555 when \'five hundred fifty five\' given', () => {
+  const number = fromReadable('five hundred fifty five');
+
+  assert.equal(number, 555);
+});
+
+it('Should return 556 when \'five hundred fifty six\' given', () => {
+  const number = fromReadable('five hundred fifty six');
+
+  assert.equal(number, 556);
+});
+
+it('Should return 557 when \'five hundred fifty seven\' given', () => {
+  const number = fromReadable('five hundred fifty seven');
+
+  assert.equal(number, 557);
+});
+
+it('Should return 558 when \'five hundred fifty eight\' given', () => {
+  const number = fromReadable('five hundred fifty eight');
+
+  assert.equal(number, 558);
+});
+
+it('Should return 559 when \'five hundred fifty nine\' given', () => {
+  const number = fromReadable('five hundred fifty nine');
+
+  assert.equal(number, 559);
+});
+
+it('Should return 560 when \'five hundred sixty\' given', () => {
+  const number = fromReadable('five hundred sixty');
+
+  assert.equal(number, 560);
+});
+
+it('Should return 561 when \'five hundred sixty one\' given', () => {
+  const number = fromReadable('five hundred sixty one');
+
+  assert.equal(number, 561);
+});
+
+it('Should return 562 when \'five hundred sixty two\' given', () => {
+  const number = fromReadable('five hundred sixty two');
+
+  assert.equal(number, 562);
+});
+
+it('Should return 563 when \'five hundred sixty three\' given', () => {
+  const number = fromReadable('five hundred sixty three');
+
+  assert.equal(number, 563);
+});
+
+it('Should return 564 when \'five hundred sixty four\' given', () => {
+  const number = fromReadable('five hundred sixty four');
+
+  assert.equal(number, 564);
+});
+
+it('Should return 565 when \'five hundred sixty five\' given', () => {
+  const number = fromReadable('five hundred sixty five');
+
+  assert.equal(number, 565);
+});
+
+it('Should return 566 when \'five hundred sixty six\' given', () => {
+  const number = fromReadable('five hundred sixty six');
+
+  assert.equal(number, 566);
+});
+
+it('Should return 567 when \'five hundred sixty seven\' given', () => {
+  const number = fromReadable('five hundred sixty seven');
+
+  assert.equal(number, 567);
+});
+
+it('Should return 568 when \'five hundred sixty eight\' given', () => {
+  const number = fromReadable('five hundred sixty eight');
+
+  assert.equal(number, 568);
+});
+
+it('Should return 569 when \'five hundred sixty nine\' given', () => {
+  const number = fromReadable('five hundred sixty nine');
+
+  assert.equal(number, 569);
+});
+
+it('Should return 570 when \'five hundred seventy\' given', () => {
+  const number = fromReadable('five hundred seventy');
+
+  assert.equal(number, 570);
+});
+
+it('Should return 571 when \'five hundred seventy one\' given', () => {
+  const number = fromReadable('five hundred seventy one');
+
+  assert.equal(number, 571);
+});
+
+it('Should return 572 when \'five hundred seventy two\' given', () => {
+  const number = fromReadable('five hundred seventy two');
+
+  assert.equal(number, 572);
+});
+
+it('Should return 573 when \'five hundred seventy three\' given', () => {
+  const number = fromReadable('five hundred seventy three');
+
+  assert.equal(number, 573);
+});
+
+it('Should return 574 when \'five hundred seventy four\' given', () => {
+  const number = fromReadable('five hundred seventy four');
+
+  assert.equal(number, 574);
+});
+
+it('Should return 575 when \'five hundred seventy five\' given', () => {
+  const number = fromReadable('five hundred seventy five');
+
+  assert.equal(number, 575);
+});
+
+it('Should return 576 when \'five hundred seventy six\' given', () => {
+  const number = fromReadable('five hundred seventy six');
+
+  assert.equal(number, 576);
+});
+
+it('Should return 577 when \'five hundred seventy seven\' given', () => {
+  const number = fromReadable('five hundred seventy seven');
+
+  assert.equal(number, 577);
+});
+
+it('Should return 578 when \'five hundred seventy eight\' given', () => {
+  const number = fromReadable('five hundred seventy eight');
+
+  assert.equal(number, 578);
+});
+
+it('Should return 579 when \'five hundred seventy nine\' given', () => {
+  const number = fromReadable('five hundred seventy nine');
+
+  assert.equal(number, 579);
+});
+
+it('Should return 580 when \'five hundred eighty\' given', () => {
+  const number = fromReadable('five hundred eighty');
+
+  assert.equal(number, 580);
+});
+
+it('Should return 581 when \'five hundred eighty one\' given', () => {
+  const number = fromReadable('five hundred eighty one');
+
+  assert.equal(number, 581);
+});
+
+it('Should return 582 when \'five hundred eighty two\' given', () => {
+  const number = fromReadable('five hundred eighty two');
+
+  assert.equal(number, 582);
+});
+
+it('Should return 583 when \'five hundred eighty three\' given', () => {
+  const number = fromReadable('five hundred eighty three');
+
+  assert.equal(number, 583);
+});
+
+it('Should return 584 when \'five hundred eighty four\' given', () => {
+  const number = fromReadable('five hundred eighty four');
+
+  assert.equal(number, 584);
+});
+
+it('Should return 585 when \'five hundred eighty five\' given', () => {
+  const number = fromReadable('five hundred eighty five');
+
+  assert.equal(number, 585);
+});
+
+it('Should return 586 when \'five hundred eighty six\' given', () => {
+  const number = fromReadable('five hundred eighty six');
+
+  assert.equal(number, 586);
+});
+
+it('Should return 587 when \'five hundred eighty seven\' given', () => {
+  const number = fromReadable('five hundred eighty seven');
+
+  assert.equal(number, 587);
+});
+
+it('Should return 588 when \'five hundred eighty eight\' given', () => {
+  const number = fromReadable('five hundred eighty eight');
+
+  assert.equal(number, 588);
+});
+
+it('Should return 589 when \'five hundred eighty nine\' given', () => {
+  const number = fromReadable('five hundred eighty nine');
+
+  assert.equal(number, 589);
+});
+
+it('Should return 590 when \'five hundred ninety\' given', () => {
+  const number = fromReadable('five hundred ninety');
+
+  assert.equal(number, 590);
+});
+
+it('Should return 591 when \'five hundred ninety one\' given', () => {
+  const number = fromReadable('five hundred ninety one');
+
+  assert.equal(number, 591);
+});
+
+it('Should return 592 when \'five hundred ninety two\' given', () => {
+  const number = fromReadable('five hundred ninety two');
+
+  assert.equal(number, 592);
+});
+
+it('Should return 593 when \'five hundred ninety three\' given', () => {
+  const number = fromReadable('five hundred ninety three');
+
+  assert.equal(number, 593);
+});
+
+it('Should return 594 when \'five hundred ninety four\' given', () => {
+  const number = fromReadable('five hundred ninety four');
+
+  assert.equal(number, 594);
+});
+
+it('Should return 595 when \'five hundred ninety five\' given', () => {
+  const number = fromReadable('five hundred ninety five');
+
+  assert.equal(number, 595);
+});
+
+it('Should return 596 when \'five hundred ninety six\' given', () => {
+  const number = fromReadable('five hundred ninety six');
+
+  assert.equal(number, 596);
+});
+
+it('Should return 597 when \'five hundred ninety seven\' given', () => {
+  const number = fromReadable('five hundred ninety seven');
+
+  assert.equal(number, 597);
+});
+
+it('Should return 598 when \'five hundred ninety eight\' given', () => {
+  const number = fromReadable('five hundred ninety eight');
+
+  assert.equal(number, 598);
+});
+
+it('Should return 599 when \'five hundred ninety nine\' given', () => {
+  const number = fromReadable('five hundred ninety nine');
+
+  assert.equal(number, 599);
+});
+
+it('Should return 600 when \'six hundred\' given', () => {
+  const number = fromReadable('six hundred');
+
+  assert.equal(number, 600);
+});
+
+it('Should return 601 when \'six hundred one\' given', () => {
+  const number = fromReadable('six hundred one');
+
+  assert.equal(number, 601);
+});
+
+it('Should return 602 when \'six hundred two\' given', () => {
+  const number = fromReadable('six hundred two');
+
+  assert.equal(number, 602);
+});
+
+it('Should return 603 when \'six hundred three\' given', () => {
+  const number = fromReadable('six hundred three');
+
+  assert.equal(number, 603);
+});
+
+it('Should return 604 when \'six hundred four\' given', () => {
+  const number = fromReadable('six hundred four');
+
+  assert.equal(number, 604);
+});
+
+it('Should return 605 when \'six hundred five\' given', () => {
+  const number = fromReadable('six hundred five');
+
+  assert.equal(number, 605);
+});
+
+it('Should return 606 when \'six hundred six\' given', () => {
+  const number = fromReadable('six hundred six');
+
+  assert.equal(number, 606);
+});
+
+it('Should return 607 when \'six hundred seven\' given', () => {
+  const number = fromReadable('six hundred seven');
+
+  assert.equal(number, 607);
+});
+
+it('Should return 608 when \'six hundred eight\' given', () => {
+  const number = fromReadable('six hundred eight');
+
+  assert.equal(number, 608);
+});
+
+it('Should return 609 when \'six hundred nine\' given', () => {
+  const number = fromReadable('six hundred nine');
+
+  assert.equal(number, 609);
+});
+
+it('Should return 610 when \'six hundred ten\' given', () => {
+  const number = fromReadable('six hundred ten');
+
+  assert.equal(number, 610);
+});
+
+it('Should return 611 when \'six hundred eleven\' given', () => {
+  const number = fromReadable('six hundred eleven');
+
+  assert.equal(number, 611);
+});
+
+it('Should return 612 when \'six hundred twelve\' given', () => {
+  const number = fromReadable('six hundred twelve');
+
+  assert.equal(number, 612);
+});
+
+it('Should return 613 when \'six hundred thirteen\' given', () => {
+  const number = fromReadable('six hundred thirteen');
+
+  assert.equal(number, 613);
+});
+
+it('Should return 614 when \'six hundred fourteen\' given', () => {
+  const number = fromReadable('six hundred fourteen');
+
+  assert.equal(number, 614);
+});
+
+it('Should return 615 when \'six hundred fifteen\' given', () => {
+  const number = fromReadable('six hundred fifteen');
+
+  assert.equal(number, 615);
+});
+
+it('Should return 616 when \'six hundred sixteen\' given', () => {
+  const number = fromReadable('six hundred sixteen');
+
+  assert.equal(number, 616);
+});
+
+it('Should return 617 when \'six hundred seventeen\' given', () => {
+  const number = fromReadable('six hundred seventeen');
+
+  assert.equal(number, 617);
+});
+
+it('Should return 618 when \'six hundred eighteen\' given', () => {
+  const number = fromReadable('six hundred eighteen');
+
+  assert.equal(number, 618);
+});
+
+it('Should return 619 when \'six hundred nineteen\' given', () => {
+  const number = fromReadable('six hundred nineteen');
+
+  assert.equal(number, 619);
+});
+
+it('Should return 620 when \'six hundred twenty\' given', () => {
+  const number = fromReadable('six hundred twenty');
+
+  assert.equal(number, 620);
+});
+
+it('Should return 621 when \'six hundred twenty one\' given', () => {
+  const number = fromReadable('six hundred twenty one');
+
+  assert.equal(number, 621);
+});
+
+it('Should return 622 when \'six hundred twenty two\' given', () => {
+  const number = fromReadable('six hundred twenty two');
+
+  assert.equal(number, 622);
+});
+
+it('Should return 623 when \'six hundred twenty three\' given', () => {
+  const number = fromReadable('six hundred twenty three');
+
+  assert.equal(number, 623);
+});
+
+it('Should return 624 when \'six hundred twenty four\' given', () => {
+  const number = fromReadable('six hundred twenty four');
+
+  assert.equal(number, 624);
+});
+
+it('Should return 625 when \'six hundred twenty five\' given', () => {
+  const number = fromReadable('six hundred twenty five');
+
+  assert.equal(number, 625);
+});
+
+it('Should return 626 when \'six hundred twenty six\' given', () => {
+  const number = fromReadable('six hundred twenty six');
+
+  assert.equal(number, 626);
+});
+
+it('Should return 627 when \'six hundred twenty seven\' given', () => {
+  const number = fromReadable('six hundred twenty seven');
+
+  assert.equal(number, 627);
+});
+
+it('Should return 628 when \'six hundred twenty eight\' given', () => {
+  const number = fromReadable('six hundred twenty eight');
+
+  assert.equal(number, 628);
+});
+
+it('Should return 629 when \'six hundred twenty nine\' given', () => {
+  const number = fromReadable('six hundred twenty nine');
+
+  assert.equal(number, 629);
+});
+
+it('Should return 630 when \'six hundred thirty\' given', () => {
+  const number = fromReadable('six hundred thirty');
+
+  assert.equal(number, 630);
+});
+
+it('Should return 631 when \'six hundred thirty one\' given', () => {
+  const number = fromReadable('six hundred thirty one');
+
+  assert.equal(number, 631);
+});
+
+it('Should return 632 when \'six hundred thirty two\' given', () => {
+  const number = fromReadable('six hundred thirty two');
+
+  assert.equal(number, 632);
+});
+
+it('Should return 633 when \'six hundred thirty three\' given', () => {
+  const number = fromReadable('six hundred thirty three');
+
+  assert.equal(number, 633);
+});
+
+it('Should return 634 when \'six hundred thirty four\' given', () => {
+  const number = fromReadable('six hundred thirty four');
+
+  assert.equal(number, 634);
+});
+
+it('Should return 635 when \'six hundred thirty five\' given', () => {
+  const number = fromReadable('six hundred thirty five');
+
+  assert.equal(number, 635);
+});
+
+it('Should return 636 when \'six hundred thirty six\' given', () => {
+  const number = fromReadable('six hundred thirty six');
+
+  assert.equal(number, 636);
+});
+
+it('Should return 637 when \'six hundred thirty seven\' given', () => {
+  const number = fromReadable('six hundred thirty seven');
+
+  assert.equal(number, 637);
+});
+
+it('Should return 638 when \'six hundred thirty eight\' given', () => {
+  const number = fromReadable('six hundred thirty eight');
+
+  assert.equal(number, 638);
+});
+
+it('Should return 639 when \'six hundred thirty nine\' given', () => {
+  const number = fromReadable('six hundred thirty nine');
+
+  assert.equal(number, 639);
+});
+
+it('Should return 640 when \'six hundred forty\' given', () => {
+  const number = fromReadable('six hundred forty');
+
+  assert.equal(number, 640);
+});
+
+it('Should return 641 when \'six hundred forty one\' given', () => {
+  const number = fromReadable('six hundred forty one');
+
+  assert.equal(number, 641);
+});
+
+it('Should return 642 when \'six hundred forty two\' given', () => {
+  const number = fromReadable('six hundred forty two');
+
+  assert.equal(number, 642);
+});
+
+it('Should return 643 when \'six hundred forty three\' given', () => {
+  const number = fromReadable('six hundred forty three');
+
+  assert.equal(number, 643);
+});
+
+it('Should return 644 when \'six hundred forty four\' given', () => {
+  const number = fromReadable('six hundred forty four');
+
+  assert.equal(number, 644);
+});
+
+it('Should return 645 when \'six hundred forty five\' given', () => {
+  const number = fromReadable('six hundred forty five');
+
+  assert.equal(number, 645);
+});
+
+it('Should return 646 when \'six hundred forty six\' given', () => {
+  const number = fromReadable('six hundred forty six');
+
+  assert.equal(number, 646);
+});
+
+it('Should return 647 when \'six hundred forty seven\' given', () => {
+  const number = fromReadable('six hundred forty seven');
+
+  assert.equal(number, 647);
+});
+
+it('Should return 648 when \'six hundred forty eight\' given', () => {
+  const number = fromReadable('six hundred forty eight');
+
+  assert.equal(number, 648);
+});
+
+it('Should return 649 when \'six hundred forty nine\' given', () => {
+  const number = fromReadable('six hundred forty nine');
+
+  assert.equal(number, 649);
+});
+
+it('Should return 650 when \'six hundred fifty\' given', () => {
+  const number = fromReadable('six hundred fifty');
+
+  assert.equal(number, 650);
+});
+
+it('Should return 651 when \'six hundred fifty one\' given', () => {
+  const number = fromReadable('six hundred fifty one');
+
+  assert.equal(number, 651);
+});
+
+it('Should return 652 when \'six hundred fifty two\' given', () => {
+  const number = fromReadable('six hundred fifty two');
+
+  assert.equal(number, 652);
+});
+
+it('Should return 653 when \'six hundred fifty three\' given', () => {
+  const number = fromReadable('six hundred fifty three');
+
+  assert.equal(number, 653);
+});
+
+it('Should return 654 when \'six hundred fifty four\' given', () => {
+  const number = fromReadable('six hundred fifty four');
+
+  assert.equal(number, 654);
+});
+
+it('Should return 655 when \'six hundred fifty five\' given', () => {
+  const number = fromReadable('six hundred fifty five');
+
+  assert.equal(number, 655);
+});
+
+it('Should return 656 when \'six hundred fifty six\' given', () => {
+  const number = fromReadable('six hundred fifty six');
+
+  assert.equal(number, 656);
+});
+
+it('Should return 657 when \'six hundred fifty seven\' given', () => {
+  const number = fromReadable('six hundred fifty seven');
+
+  assert.equal(number, 657);
+});
+
+it('Should return 658 when \'six hundred fifty eight\' given', () => {
+  const number = fromReadable('six hundred fifty eight');
+
+  assert.equal(number, 658);
+});
+
+it('Should return 659 when \'six hundred fifty nine\' given', () => {
+  const number = fromReadable('six hundred fifty nine');
+
+  assert.equal(number, 659);
+});
+
+it('Should return 660 when \'six hundred sixty\' given', () => {
+  const number = fromReadable('six hundred sixty');
+
+  assert.equal(number, 660);
+});
+
+it('Should return 661 when \'six hundred sixty one\' given', () => {
+  const number = fromReadable('six hundred sixty one');
+
+  assert.equal(number, 661);
+});
+
+it('Should return 662 when \'six hundred sixty two\' given', () => {
+  const number = fromReadable('six hundred sixty two');
+
+  assert.equal(number, 662);
+});
+
+it('Should return 663 when \'six hundred sixty three\' given', () => {
+  const number = fromReadable('six hundred sixty three');
+
+  assert.equal(number, 663);
+});
+
+it('Should return 664 when \'six hundred sixty four\' given', () => {
+  const number = fromReadable('six hundred sixty four');
+
+  assert.equal(number, 664);
+});
+
+it('Should return 665 when \'six hundred sixty five\' given', () => {
+  const number = fromReadable('six hundred sixty five');
+
+  assert.equal(number, 665);
+});
+
+it('Should return 666 when \'six hundred sixty six\' given', () => {
+  const number = fromReadable('six hundred sixty six');
+
+  assert.equal(number, 666);
+});
+
+it('Should return 667 when \'six hundred sixty seven\' given', () => {
+  const number = fromReadable('six hundred sixty seven');
+
+  assert.equal(number, 667);
+});
+
+it('Should return 668 when \'six hundred sixty eight\' given', () => {
+  const number = fromReadable('six hundred sixty eight');
+
+  assert.equal(number, 668);
+});
+
+it('Should return 669 when \'six hundred sixty nine\' given', () => {
+  const number = fromReadable('six hundred sixty nine');
+
+  assert.equal(number, 669);
+});
+
+it('Should return 670 when \'six hundred seventy\' given', () => {
+  const number = fromReadable('six hundred seventy');
+
+  assert.equal(number, 670);
+});
+
+it('Should return 671 when \'six hundred seventy one\' given', () => {
+  const number = fromReadable('six hundred seventy one');
+
+  assert.equal(number, 671);
+});
+
+it('Should return 672 when \'six hundred seventy two\' given', () => {
+  const number = fromReadable('six hundred seventy two');
+
+  assert.equal(number, 672);
+});
+
+it('Should return 673 when \'six hundred seventy three\' given', () => {
+  const number = fromReadable('six hundred seventy three');
+
+  assert.equal(number, 673);
+});
+
+it('Should return 674 when \'six hundred seventy four\' given', () => {
+  const number = fromReadable('six hundred seventy four');
+
+  assert.equal(number, 674);
+});
+
+it('Should return 675 when \'six hundred seventy five\' given', () => {
+  const number = fromReadable('six hundred seventy five');
+
+  assert.equal(number, 675);
+});
+
+it('Should return 676 when \'six hundred seventy six\' given', () => {
+  const number = fromReadable('six hundred seventy six');
+
+  assert.equal(number, 676);
+});
+
+it('Should return 677 when \'six hundred seventy seven\' given', () => {
+  const number = fromReadable('six hundred seventy seven');
+
+  assert.equal(number, 677);
+});
+
+it('Should return 678 when \'six hundred seventy eight\' given', () => {
+  const number = fromReadable('six hundred seventy eight');
+
+  assert.equal(number, 678);
+});
+
+it('Should return 679 when \'six hundred seventy nine\' given', () => {
+  const number = fromReadable('six hundred seventy nine');
+
+  assert.equal(number, 679);
+});
+
+it('Should return 680 when \'six hundred eighty\' given', () => {
+  const number = fromReadable('six hundred eighty');
+
+  assert.equal(number, 680);
+});
+
+it('Should return 681 when \'six hundred eighty one\' given', () => {
+  const number = fromReadable('six hundred eighty one');
+
+  assert.equal(number, 681);
+});
+
+it('Should return 682 when \'six hundred eighty two\' given', () => {
+  const number = fromReadable('six hundred eighty two');
+
+  assert.equal(number, 682);
+});
+
+it('Should return 683 when \'six hundred eighty three\' given', () => {
+  const number = fromReadable('six hundred eighty three');
+
+  assert.equal(number, 683);
+});
+
+it('Should return 684 when \'six hundred eighty four\' given', () => {
+  const number = fromReadable('six hundred eighty four');
+
+  assert.equal(number, 684);
+});
+
+it('Should return 685 when \'six hundred eighty five\' given', () => {
+  const number = fromReadable('six hundred eighty five');
+
+  assert.equal(number, 685);
+});
+
+it('Should return 686 when \'six hundred eighty six\' given', () => {
+  const number = fromReadable('six hundred eighty six');
+
+  assert.equal(number, 686);
+});
+
+it('Should return 687 when \'six hundred eighty seven\' given', () => {
+  const number = fromReadable('six hundred eighty seven');
+
+  assert.equal(number, 687);
+});
+
+it('Should return 688 when \'six hundred eighty eight\' given', () => {
+  const number = fromReadable('six hundred eighty eight');
+
+  assert.equal(number, 688);
+});
+
+it('Should return 689 when \'six hundred eighty nine\' given', () => {
+  const number = fromReadable('six hundred eighty nine');
+
+  assert.equal(number, 689);
+});
+
+it('Should return 690 when \'six hundred ninety\' given', () => {
+  const number = fromReadable('six hundred ninety');
+
+  assert.equal(number, 690);
+});
+
+it('Should return 691 when \'six hundred ninety one\' given', () => {
+  const number = fromReadable('six hundred ninety one');
+
+  assert.equal(number, 691);
+});
+
+it('Should return 692 when \'six hundred ninety two\' given', () => {
+  const number = fromReadable('six hundred ninety two');
+
+  assert.equal(number, 692);
+});
+
+it('Should return 693 when \'six hundred ninety three\' given', () => {
+  const number = fromReadable('six hundred ninety three');
+
+  assert.equal(number, 693);
+});
+
+it('Should return 694 when \'six hundred ninety four\' given', () => {
+  const number = fromReadable('six hundred ninety four');
+
+  assert.equal(number, 694);
+});
+
+it('Should return 695 when \'six hundred ninety five\' given', () => {
+  const number = fromReadable('six hundred ninety five');
+
+  assert.equal(number, 695);
+});
+
+it('Should return 696 when \'six hundred ninety six\' given', () => {
+  const number = fromReadable('six hundred ninety six');
+
+  assert.equal(number, 696);
+});
+
+it('Should return 697 when \'six hundred ninety seven\' given', () => {
+  const number = fromReadable('six hundred ninety seven');
+
+  assert.equal(number, 697);
+});
+
+it('Should return 698 when \'six hundred ninety eight\' given', () => {
+  const number = fromReadable('six hundred ninety eight');
+
+  assert.equal(number, 698);
+});
+
+it('Should return 699 when \'six hundred ninety nine\' given', () => {
+  const number = fromReadable('six hundred ninety nine');
+
+  assert.equal(number, 699);
+});
+
+it('Should return 700 when \'seven hundred\' given', () => {
+  const number = fromReadable('seven hundred');
+
+  assert.equal(number, 700);
+});
+
+it('Should return 701 when \'seven hundred one\' given', () => {
+  const number = fromReadable('seven hundred one');
+
+  assert.equal(number, 701);
+});
+
+it('Should return 702 when \'seven hundred two\' given', () => {
+  const number = fromReadable('seven hundred two');
+
+  assert.equal(number, 702);
+});
+
+it('Should return 703 when \'seven hundred three\' given', () => {
+  const number = fromReadable('seven hundred three');
+
+  assert.equal(number, 703);
+});
+
+it('Should return 704 when \'seven hundred four\' given', () => {
+  const number = fromReadable('seven hundred four');
+
+  assert.equal(number, 704);
+});
+
+it('Should return 705 when \'seven hundred five\' given', () => {
+  const number = fromReadable('seven hundred five');
+
+  assert.equal(number, 705);
+});
+
+it('Should return 706 when \'seven hundred six\' given', () => {
+  const number = fromReadable('seven hundred six');
+
+  assert.equal(number, 706);
+});
+
+it('Should return 707 when \'seven hundred seven\' given', () => {
+  const number = fromReadable('seven hundred seven');
+
+  assert.equal(number, 707);
+});
+
+it('Should return 708 when \'seven hundred eight\' given', () => {
+  const number = fromReadable('seven hundred eight');
+
+  assert.equal(number, 708);
+});
+
+it('Should return 709 when \'seven hundred nine\' given', () => {
+  const number = fromReadable('seven hundred nine');
+
+  assert.equal(number, 709);
+});
+
+it('Should return 710 when \'seven hundred ten\' given', () => {
+  const number = fromReadable('seven hundred ten');
+
+  assert.equal(number, 710);
+});
+
+it('Should return 711 when \'seven hundred eleven\' given', () => {
+  const number = fromReadable('seven hundred eleven');
+
+  assert.equal(number, 711);
+});
+
+it('Should return 712 when \'seven hundred twelve\' given', () => {
+  const number = fromReadable('seven hundred twelve');
+
+  assert.equal(number, 712);
+});
+
+it('Should return 713 when \'seven hundred thirteen\' given', () => {
+  const number = fromReadable('seven hundred thirteen');
+
+  assert.equal(number, 713);
+});
+
+it('Should return 714 when \'seven hundred fourteen\' given', () => {
+  const number = fromReadable('seven hundred fourteen');
+
+  assert.equal(number, 714);
+});
+
+it('Should return 715 when \'seven hundred fifteen\' given', () => {
+  const number = fromReadable('seven hundred fifteen');
+
+  assert.equal(number, 715);
+});
+
+it('Should return 716 when \'seven hundred sixteen\' given', () => {
+  const number = fromReadable('seven hundred sixteen');
+
+  assert.equal(number, 716);
+});
+
+it('Should return 717 when \'seven hundred seventeen\' given', () => {
+  const number = fromReadable('seven hundred seventeen');
+
+  assert.equal(number, 717);
+});
+
+it('Should return 718 when \'seven hundred eighteen\' given', () => {
+  const number = fromReadable('seven hundred eighteen');
+
+  assert.equal(number, 718);
+});
+
+it('Should return 719 when \'seven hundred nineteen\' given', () => {
+  const number = fromReadable('seven hundred nineteen');
+
+  assert.equal(number, 719);
+});
+
+it('Should return 720 when \'seven hundred twenty\' given', () => {
+  const number = fromReadable('seven hundred twenty');
+
+  assert.equal(number, 720);
+});
+
+it('Should return 721 when \'seven hundred twenty one\' given', () => {
+  const number = fromReadable('seven hundred twenty one');
+
+  assert.equal(number, 721);
+});
+
+it('Should return 722 when \'seven hundred twenty two\' given', () => {
+  const number = fromReadable('seven hundred twenty two');
+
+  assert.equal(number, 722);
+});
+
+it('Should return 723 when \'seven hundred twenty three\' given', () => {
+  const number = fromReadable('seven hundred twenty three');
+
+  assert.equal(number, 723);
+});
+
+it('Should return 724 when \'seven hundred twenty four\' given', () => {
+  const number = fromReadable('seven hundred twenty four');
+
+  assert.equal(number, 724);
+});
+
+it('Should return 725 when \'seven hundred twenty five\' given', () => {
+  const number = fromReadable('seven hundred twenty five');
+
+  assert.equal(number, 725);
+});
+
+it('Should return 726 when \'seven hundred twenty six\' given', () => {
+  const number = fromReadable('seven hundred twenty six');
+
+  assert.equal(number, 726);
+});
+
+it('Should return 727 when \'seven hundred twenty seven\' given', () => {
+  const number = fromReadable('seven hundred twenty seven');
+
+  assert.equal(number, 727);
+});
+
+it('Should return 728 when \'seven hundred twenty eight\' given', () => {
+  const number = fromReadable('seven hundred twenty eight');
+
+  assert.equal(number, 728);
+});
+
+it('Should return 729 when \'seven hundred twenty nine\' given', () => {
+  const number = fromReadable('seven hundred twenty nine');
+
+  assert.equal(number, 729);
+});
+
+it('Should return 730 when \'seven hundred thirty\' given', () => {
+  const number = fromReadable('seven hundred thirty');
+
+  assert.equal(number, 730);
+});
+
+it('Should return 731 when \'seven hundred thirty one\' given', () => {
+  const number = fromReadable('seven hundred thirty one');
+
+  assert.equal(number, 731);
+});
+
+it('Should return 732 when \'seven hundred thirty two\' given', () => {
+  const number = fromReadable('seven hundred thirty two');
+
+  assert.equal(number, 732);
+});
+
+it('Should return 733 when \'seven hundred thirty three\' given', () => {
+  const number = fromReadable('seven hundred thirty three');
+
+  assert.equal(number, 733);
+});
+
+it('Should return 734 when \'seven hundred thirty four\' given', () => {
+  const number = fromReadable('seven hundred thirty four');
+
+  assert.equal(number, 734);
+});
+
+it('Should return 735 when \'seven hundred thirty five\' given', () => {
+  const number = fromReadable('seven hundred thirty five');
+
+  assert.equal(number, 735);
+});
+
+it('Should return 736 when \'seven hundred thirty six\' given', () => {
+  const number = fromReadable('seven hundred thirty six');
+
+  assert.equal(number, 736);
+});
+
+it('Should return 737 when \'seven hundred thirty seven\' given', () => {
+  const number = fromReadable('seven hundred thirty seven');
+
+  assert.equal(number, 737);
+});
+
+it('Should return 738 when \'seven hundred thirty eight\' given', () => {
+  const number = fromReadable('seven hundred thirty eight');
+
+  assert.equal(number, 738);
+});
+
+it('Should return 739 when \'seven hundred thirty nine\' given', () => {
+  const number = fromReadable('seven hundred thirty nine');
+
+  assert.equal(number, 739);
+});
+
+it('Should return 740 when \'seven hundred forty\' given', () => {
+  const number = fromReadable('seven hundred forty');
+
+  assert.equal(number, 740);
+});
+
+it('Should return 741 when \'seven hundred forty one\' given', () => {
+  const number = fromReadable('seven hundred forty one');
+
+  assert.equal(number, 741);
+});
+
+it('Should return 742 when \'seven hundred forty two\' given', () => {
+  const number = fromReadable('seven hundred forty two');
+
+  assert.equal(number, 742);
+});
+
+it('Should return 743 when \'seven hundred forty three\' given', () => {
+  const number = fromReadable('seven hundred forty three');
+
+  assert.equal(number, 743);
+});
+
+it('Should return 744 when \'seven hundred forty four\' given', () => {
+  const number = fromReadable('seven hundred forty four');
+
+  assert.equal(number, 744);
+});
+
+it('Should return 745 when \'seven hundred forty five\' given', () => {
+  const number = fromReadable('seven hundred forty five');
+
+  assert.equal(number, 745);
+});
+
+it('Should return 746 when \'seven hundred forty six\' given', () => {
+  const number = fromReadable('seven hundred forty six');
+
+  assert.equal(number, 746);
+});
+
+it('Should return 747 when \'seven hundred forty seven\' given', () => {
+  const number = fromReadable('seven hundred forty seven');
+
+  assert.equal(number, 747);
+});
+
+it('Should return 748 when \'seven hundred forty eight\' given', () => {
+  const number = fromReadable('seven hundred forty eight');
+
+  assert.equal(number, 748);
+});
+
+it('Should return 749 when \'seven hundred forty nine\' given', () => {
+  const number = fromReadable('seven hundred forty nine');
+
+  assert.equal(number, 749);
+});
+
+it('Should return 750 when \'seven hundred fifty\' given', () => {
+  const number = fromReadable('seven hundred fifty');
+
+  assert.equal(number, 750);
+});
+
+it('Should return 751 when \'seven hundred fifty one\' given', () => {
+  const number = fromReadable('seven hundred fifty one');
+
+  assert.equal(number, 751);
+});
+
+it('Should return 752 when \'seven hundred fifty two\' given', () => {
+  const number = fromReadable('seven hundred fifty two');
+
+  assert.equal(number, 752);
+});
+
+it('Should return 753 when \'seven hundred fifty three\' given', () => {
+  const number = fromReadable('seven hundred fifty three');
+
+  assert.equal(number, 753);
+});
+
+it('Should return 754 when \'seven hundred fifty four\' given', () => {
+  const number = fromReadable('seven hundred fifty four');
+
+  assert.equal(number, 754);
+});
+
+it('Should return 755 when \'seven hundred fifty five\' given', () => {
+  const number = fromReadable('seven hundred fifty five');
+
+  assert.equal(number, 755);
+});
+
+it('Should return 756 when \'seven hundred fifty six\' given', () => {
+  const number = fromReadable('seven hundred fifty six');
+
+  assert.equal(number, 756);
+});
+
+it('Should return 757 when \'seven hundred fifty seven\' given', () => {
+  const number = fromReadable('seven hundred fifty seven');
+
+  assert.equal(number, 757);
+});
+
+it('Should return 758 when \'seven hundred fifty eight\' given', () => {
+  const number = fromReadable('seven hundred fifty eight');
+
+  assert.equal(number, 758);
+});
+
+it('Should return 759 when \'seven hundred fifty nine\' given', () => {
+  const number = fromReadable('seven hundred fifty nine');
+
+  assert.equal(number, 759);
+});
+
+it('Should return 760 when \'seven hundred sixty\' given', () => {
+  const number = fromReadable('seven hundred sixty');
+
+  assert.equal(number, 760);
+});
+
+it('Should return 761 when \'seven hundred sixty one\' given', () => {
+  const number = fromReadable('seven hundred sixty one');
+
+  assert.equal(number, 761);
+});
+
+it('Should return 762 when \'seven hundred sixty two\' given', () => {
+  const number = fromReadable('seven hundred sixty two');
+
+  assert.equal(number, 762);
+});
+
+it('Should return 763 when \'seven hundred sixty three\' given', () => {
+  const number = fromReadable('seven hundred sixty three');
+
+  assert.equal(number, 763);
+});
+
+it('Should return 764 when \'seven hundred sixty four\' given', () => {
+  const number = fromReadable('seven hundred sixty four');
+
+  assert.equal(number, 764);
+});
+
+it('Should return 765 when \'seven hundred sixty five\' given', () => {
+  const number = fromReadable('seven hundred sixty five');
+
+  assert.equal(number, 765);
+});
+
+it('Should return 766 when \'seven hundred sixty six\' given', () => {
+  const number = fromReadable('seven hundred sixty six');
+
+  assert.equal(number, 766);
+});
+
+it('Should return 767 when \'seven hundred sixty seven\' given', () => {
+  const number = fromReadable('seven hundred sixty seven');
+
+  assert.equal(number, 767);
+});
+
+it('Should return 768 when \'seven hundred sixty eight\' given', () => {
+  const number = fromReadable('seven hundred sixty eight');
+
+  assert.equal(number, 768);
+});
+
+it('Should return 769 when \'seven hundred sixty nine\' given', () => {
+  const number = fromReadable('seven hundred sixty nine');
+
+  assert.equal(number, 769);
+});
+
+it('Should return 770 when \'seven hundred seventy\' given', () => {
+  const number = fromReadable('seven hundred seventy');
+
+  assert.equal(number, 770);
+});
+
+it('Should return 771 when \'seven hundred seventy one\' given', () => {
+  const number = fromReadable('seven hundred seventy one');
+
+  assert.equal(number, 771);
+});
+
+it('Should return 772 when \'seven hundred seventy two\' given', () => {
+  const number = fromReadable('seven hundred seventy two');
+
+  assert.equal(number, 772);
+});
+
+it('Should return 773 when \'seven hundred seventy three\' given', () => {
+  const number = fromReadable('seven hundred seventy three');
+
+  assert.equal(number, 773);
+});
+
+it('Should return 774 when \'seven hundred seventy four\' given', () => {
+  const number = fromReadable('seven hundred seventy four');
+
+  assert.equal(number, 774);
+});
+
+it('Should return 775 when \'seven hundred seventy five\' given', () => {
+  const number = fromReadable('seven hundred seventy five');
+
+  assert.equal(number, 775);
+});
+
+it('Should return 776 when \'seven hundred seventy six\' given', () => {
+  const number = fromReadable('seven hundred seventy six');
+
+  assert.equal(number, 776);
+});
+
+it('Should return 777 when \'seven hundred seventy seven\' given', () => {
+  const number = fromReadable('seven hundred seventy seven');
+
+  assert.equal(number, 777);
+});
+
+it('Should return 778 when \'seven hundred seventy eight\' given', () => {
+  const number = fromReadable('seven hundred seventy eight');
+
+  assert.equal(number, 778);
+});
+
+it('Should return 779 when \'seven hundred seventy nine\' given', () => {
+  const number = fromReadable('seven hundred seventy nine');
+
+  assert.equal(number, 779);
+});
+
+it('Should return 780 when \'seven hundred eighty\' given', () => {
+  const number = fromReadable('seven hundred eighty');
+
+  assert.equal(number, 780);
+});
+
+it('Should return 781 when \'seven hundred eighty one\' given', () => {
+  const number = fromReadable('seven hundred eighty one');
+
+  assert.equal(number, 781);
+});
+
+it('Should return 782 when \'seven hundred eighty two\' given', () => {
+  const number = fromReadable('seven hundred eighty two');
+
+  assert.equal(number, 782);
+});
+
+it('Should return 783 when \'seven hundred eighty three\' given', () => {
+  const number = fromReadable('seven hundred eighty three');
+
+  assert.equal(number, 783);
+});
+
+it('Should return 784 when \'seven hundred eighty four\' given', () => {
+  const number = fromReadable('seven hundred eighty four');
+
+  assert.equal(number, 784);
+});
+
+it('Should return 785 when \'seven hundred eighty five\' given', () => {
+  const number = fromReadable('seven hundred eighty five');
+
+  assert.equal(number, 785);
+});
+
+it('Should return 786 when \'seven hundred eighty six\' given', () => {
+  const number = fromReadable('seven hundred eighty six');
+
+  assert.equal(number, 786);
+});
+
+it('Should return 787 when \'seven hundred eighty seven\' given', () => {
+  const number = fromReadable('seven hundred eighty seven');
+
+  assert.equal(number, 787);
+});
+
+it('Should return 788 when \'seven hundred eighty eight\' given', () => {
+  const number = fromReadable('seven hundred eighty eight');
+
+  assert.equal(number, 788);
+});
+
+it('Should return 789 when \'seven hundred eighty nine\' given', () => {
+  const number = fromReadable('seven hundred eighty nine');
+
+  assert.equal(number, 789);
+});
+
+it('Should return 790 when \'seven hundred ninety\' given', () => {
+  const number = fromReadable('seven hundred ninety');
+
+  assert.equal(number, 790);
+});
+
+it('Should return 791 when \'seven hundred ninety one\' given', () => {
+  const number = fromReadable('seven hundred ninety one');
+
+  assert.equal(number, 791);
+});
+
+it('Should return 792 when \'seven hundred ninety two\' given', () => {
+  const number = fromReadable('seven hundred ninety two');
+
+  assert.equal(number, 792);
+});
+
+it('Should return 793 when \'seven hundred ninety three\' given', () => {
+  const number = fromReadable('seven hundred ninety three');
+
+  assert.equal(number, 793);
+});
+
+it('Should return 794 when \'seven hundred ninety four\' given', () => {
+  const number = fromReadable('seven hundred ninety four');
+
+  assert.equal(number, 794);
+});
+
+it('Should return 795 when \'seven hundred ninety five\' given', () => {
+  const number = fromReadable('seven hundred ninety five');
+
+  assert.equal(number, 795);
+});
+
+it('Should return 796 when \'seven hundred ninety six\' given', () => {
+  const number = fromReadable('seven hundred ninety six');
+
+  assert.equal(number, 796);
+});
+
+it('Should return 797 when \'seven hundred ninety seven\' given', () => {
+  const number = fromReadable('seven hundred ninety seven');
+
+  assert.equal(number, 797);
+});
+
+it('Should return 798 when \'seven hundred ninety eight\' given', () => {
+  const number = fromReadable('seven hundred ninety eight');
+
+  assert.equal(number, 798);
+});
+
+it('Should return 799 when \'seven hundred ninety nine\' given', () => {
+  const number = fromReadable('seven hundred ninety nine');
+
+  assert.equal(number, 799);
+});
+
+it('Should return 800 when \'eight hundred\' given', () => {
+  const number = fromReadable('eight hundred');
+
+  assert.equal(number, 800);
+});
+
+it('Should return 801 when \'eight hundred one\' given', () => {
+  const number = fromReadable('eight hundred one');
+
+  assert.equal(number, 801);
+});
+
+it('Should return 802 when \'eight hundred two\' given', () => {
+  const number = fromReadable('eight hundred two');
+
+  assert.equal(number, 802);
+});
+
+it('Should return 803 when \'eight hundred three\' given', () => {
+  const number = fromReadable('eight hundred three');
+
+  assert.equal(number, 803);
+});
+
+it('Should return 804 when \'eight hundred four\' given', () => {
+  const number = fromReadable('eight hundred four');
+
+  assert.equal(number, 804);
+});
+
+it('Should return 805 when \'eight hundred five\' given', () => {
+  const number = fromReadable('eight hundred five');
+
+  assert.equal(number, 805);
+});
+
+it('Should return 806 when \'eight hundred six\' given', () => {
+  const number = fromReadable('eight hundred six');
+
+  assert.equal(number, 806);
+});
+
+it('Should return 807 when \'eight hundred seven\' given', () => {
+  const number = fromReadable('eight hundred seven');
+
+  assert.equal(number, 807);
+});
+
+it('Should return 808 when \'eight hundred eight\' given', () => {
+  const number = fromReadable('eight hundred eight');
+
+  assert.equal(number, 808);
+});
+
+it('Should return 809 when \'eight hundred nine\' given', () => {
+  const number = fromReadable('eight hundred nine');
+
+  assert.equal(number, 809);
+});
+
+it('Should return 810 when \'eight hundred ten\' given', () => {
+  const number = fromReadable('eight hundred ten');
+
+  assert.equal(number, 810);
+});
+
+it('Should return 811 when \'eight hundred eleven\' given', () => {
+  const number = fromReadable('eight hundred eleven');
+
+  assert.equal(number, 811);
+});
+
+it('Should return 812 when \'eight hundred twelve\' given', () => {
+  const number = fromReadable('eight hundred twelve');
+
+  assert.equal(number, 812);
+});
+
+it('Should return 813 when \'eight hundred thirteen\' given', () => {
+  const number = fromReadable('eight hundred thirteen');
+
+  assert.equal(number, 813);
+});
+
+it('Should return 814 when \'eight hundred fourteen\' given', () => {
+  const number = fromReadable('eight hundred fourteen');
+
+  assert.equal(number, 814);
+});
+
+it('Should return 815 when \'eight hundred fifteen\' given', () => {
+  const number = fromReadable('eight hundred fifteen');
+
+  assert.equal(number, 815);
+});
+
+it('Should return 816 when \'eight hundred sixteen\' given', () => {
+  const number = fromReadable('eight hundred sixteen');
+
+  assert.equal(number, 816);
+});
+
+it('Should return 817 when \'eight hundred seventeen\' given', () => {
+  const number = fromReadable('eight hundred seventeen');
+
+  assert.equal(number, 817);
+});
+
+it('Should return 818 when \'eight hundred eighteen\' given', () => {
+  const number = fromReadable('eight hundred eighteen');
+
+  assert.equal(number, 818);
+});
+
+it('Should return 819 when \'eight hundred nineteen\' given', () => {
+  const number = fromReadable('eight hundred nineteen');
+
+  assert.equal(number, 819);
+});
+
+it('Should return 820 when \'eight hundred twenty\' given', () => {
+  const number = fromReadable('eight hundred twenty');
+
+  assert.equal(number, 820);
+});
+
+it('Should return 821 when \'eight hundred twenty one\' given', () => {
+  const number = fromReadable('eight hundred twenty one');
+
+  assert.equal(number, 821);
+});
+
+it('Should return 822 when \'eight hundred twenty two\' given', () => {
+  const number = fromReadable('eight hundred twenty two');
+
+  assert.equal(number, 822);
+});
+
+it('Should return 823 when \'eight hundred twenty three\' given', () => {
+  const number = fromReadable('eight hundred twenty three');
+
+  assert.equal(number, 823);
+});
+
+it('Should return 824 when \'eight hundred twenty four\' given', () => {
+  const number = fromReadable('eight hundred twenty four');
+
+  assert.equal(number, 824);
+});
+
+it('Should return 825 when \'eight hundred twenty five\' given', () => {
+  const number = fromReadable('eight hundred twenty five');
+
+  assert.equal(number, 825);
+});
+
+it('Should return 826 when \'eight hundred twenty six\' given', () => {
+  const number = fromReadable('eight hundred twenty six');
+
+  assert.equal(number, 826);
+});
+
+it('Should return 827 when \'eight hundred twenty seven\' given', () => {
+  const number = fromReadable('eight hundred twenty seven');
+
+  assert.equal(number, 827);
+});
+
+it('Should return 828 when \'eight hundred twenty eight\' given', () => {
+  const number = fromReadable('eight hundred twenty eight');
+
+  assert.equal(number, 828);
+});
+
+it('Should return 829 when \'eight hundred twenty nine\' given', () => {
+  const number = fromReadable('eight hundred twenty nine');
+
+  assert.equal(number, 829);
+});
+
+it('Should return 830 when \'eight hundred thirty\' given', () => {
+  const number = fromReadable('eight hundred thirty');
+
+  assert.equal(number, 830);
+});
+
+it('Should return 831 when \'eight hundred thirty one\' given', () => {
+  const number = fromReadable('eight hundred thirty one');
+
+  assert.equal(number, 831);
+});
+
+it('Should return 832 when \'eight hundred thirty two\' given', () => {
+  const number = fromReadable('eight hundred thirty two');
+
+  assert.equal(number, 832);
+});
+
+it('Should return 833 when \'eight hundred thirty three\' given', () => {
+  const number = fromReadable('eight hundred thirty three');
+
+  assert.equal(number, 833);
+});
+
+it('Should return 834 when \'eight hundred thirty four\' given', () => {
+  const number = fromReadable('eight hundred thirty four');
+
+  assert.equal(number, 834);
+});
+
+it('Should return 835 when \'eight hundred thirty five\' given', () => {
+  const number = fromReadable('eight hundred thirty five');
+
+  assert.equal(number, 835);
+});
+
+it('Should return 836 when \'eight hundred thirty six\' given', () => {
+  const number = fromReadable('eight hundred thirty six');
+
+  assert.equal(number, 836);
+});
+
+it('Should return 837 when \'eight hundred thirty seven\' given', () => {
+  const number = fromReadable('eight hundred thirty seven');
+
+  assert.equal(number, 837);
+});
+
+it('Should return 838 when \'eight hundred thirty eight\' given', () => {
+  const number = fromReadable('eight hundred thirty eight');
+
+  assert.equal(number, 838);
+});
+
+it('Should return 839 when \'eight hundred thirty nine\' given', () => {
+  const number = fromReadable('eight hundred thirty nine');
+
+  assert.equal(number, 839);
+});
+
+it('Should return 840 when \'eight hundred forty\' given', () => {
+  const number = fromReadable('eight hundred forty');
+
+  assert.equal(number, 840);
+});
+
+it('Should return 841 when \'eight hundred forty one\' given', () => {
+  const number = fromReadable('eight hundred forty one');
+
+  assert.equal(number, 841);
+});
+
+it('Should return 842 when \'eight hundred forty two\' given', () => {
+  const number = fromReadable('eight hundred forty two');
+
+  assert.equal(number, 842);
+});
+
+it('Should return 843 when \'eight hundred forty three\' given', () => {
+  const number = fromReadable('eight hundred forty three');
+
+  assert.equal(number, 843);
+});
+
+it('Should return 844 when \'eight hundred forty four\' given', () => {
+  const number = fromReadable('eight hundred forty four');
+
+  assert.equal(number, 844);
+});
+
+it('Should return 845 when \'eight hundred forty five\' given', () => {
+  const number = fromReadable('eight hundred forty five');
+
+  assert.equal(number, 845);
+});
+
+it('Should return 846 when \'eight hundred forty six\' given', () => {
+  const number = fromReadable('eight hundred forty six');
+
+  assert.equal(number, 846);
+});
+
+it('Should return 847 when \'eight hundred forty seven\' given', () => {
+  const number = fromReadable('eight hundred forty seven');
+
+  assert.equal(number, 847);
+});
+
+it('Should return 848 when \'eight hundred forty eight\' given', () => {
+  const number = fromReadable('eight hundred forty eight');
+
+  assert.equal(number, 848);
+});
+
+it('Should return 849 when \'eight hundred forty nine\' given', () => {
+  const number = fromReadable('eight hundred forty nine');
+
+  assert.equal(number, 849);
+});
+
+it('Should return 850 when \'eight hundred fifty\' given', () => {
+  const number = fromReadable('eight hundred fifty');
+
+  assert.equal(number, 850);
+});
+
+it('Should return 851 when \'eight hundred fifty one\' given', () => {
+  const number = fromReadable('eight hundred fifty one');
+
+  assert.equal(number, 851);
+});
+
+it('Should return 852 when \'eight hundred fifty two\' given', () => {
+  const number = fromReadable('eight hundred fifty two');
+
+  assert.equal(number, 852);
+});
+
+it('Should return 853 when \'eight hundred fifty three\' given', () => {
+  const number = fromReadable('eight hundred fifty three');
+
+  assert.equal(number, 853);
+});
+
+it('Should return 854 when \'eight hundred fifty four\' given', () => {
+  const number = fromReadable('eight hundred fifty four');
+
+  assert.equal(number, 854);
+});
+
+it('Should return 855 when \'eight hundred fifty five\' given', () => {
+  const number = fromReadable('eight hundred fifty five');
+
+  assert.equal(number, 855);
+});
+
+it('Should return 856 when \'eight hundred fifty six\' given', () => {
+  const number = fromReadable('eight hundred fifty six');
+
+  assert.equal(number, 856);
+});
+
+it('Should return 857 when \'eight hundred fifty seven\' given', () => {
+  const number = fromReadable('eight hundred fifty seven');
+
+  assert.equal(number, 857);
+});
+
+it('Should return 858 when \'eight hundred fifty eight\' given', () => {
+  const number = fromReadable('eight hundred fifty eight');
+
+  assert.equal(number, 858);
+});
+
+it('Should return 859 when \'eight hundred fifty nine\' given', () => {
+  const number = fromReadable('eight hundred fifty nine');
+
+  assert.equal(number, 859);
+});
+
+it('Should return 860 when \'eight hundred sixty\' given', () => {
+  const number = fromReadable('eight hundred sixty');
+
+  assert.equal(number, 860);
+});
+
+it('Should return 861 when \'eight hundred sixty one\' given', () => {
+  const number = fromReadable('eight hundred sixty one');
+
+  assert.equal(number, 861);
+});
+
+it('Should return 862 when \'eight hundred sixty two\' given', () => {
+  const number = fromReadable('eight hundred sixty two');
+
+  assert.equal(number, 862);
+});
+
+it('Should return 863 when \'eight hundred sixty three\' given', () => {
+  const number = fromReadable('eight hundred sixty three');
+
+  assert.equal(number, 863);
+});
+
+it('Should return 864 when \'eight hundred sixty four\' given', () => {
+  const number = fromReadable('eight hundred sixty four');
+
+  assert.equal(number, 864);
+});
+
+it('Should return 865 when \'eight hundred sixty five\' given', () => {
+  const number = fromReadable('eight hundred sixty five');
+
+  assert.equal(number, 865);
+});
+
+it('Should return 866 when \'eight hundred sixty six\' given', () => {
+  const number = fromReadable('eight hundred sixty six');
+
+  assert.equal(number, 866);
+});
+
+it('Should return 867 when \'eight hundred sixty seven\' given', () => {
+  const number = fromReadable('eight hundred sixty seven');
+
+  assert.equal(number, 867);
+});
+
+it('Should return 868 when \'eight hundred sixty eight\' given', () => {
+  const number = fromReadable('eight hundred sixty eight');
+
+  assert.equal(number, 868);
+});
+
+it('Should return 869 when \'eight hundred sixty nine\' given', () => {
+  const number = fromReadable('eight hundred sixty nine');
+
+  assert.equal(number, 869);
+});
+
+it('Should return 870 when \'eight hundred seventy\' given', () => {
+  const number = fromReadable('eight hundred seventy');
+
+  assert.equal(number, 870);
+});
+
+it('Should return 871 when \'eight hundred seventy one\' given', () => {
+  const number = fromReadable('eight hundred seventy one');
+
+  assert.equal(number, 871);
+});
+
+it('Should return 872 when \'eight hundred seventy two\' given', () => {
+  const number = fromReadable('eight hundred seventy two');
+
+  assert.equal(number, 872);
+});
+
+it('Should return 873 when \'eight hundred seventy three\' given', () => {
+  const number = fromReadable('eight hundred seventy three');
+
+  assert.equal(number, 873);
+});
+
+it('Should return 874 when \'eight hundred seventy four\' given', () => {
+  const number = fromReadable('eight hundred seventy four');
+
+  assert.equal(number, 874);
+});
+
+it('Should return 875 when \'eight hundred seventy five\' given', () => {
+  const number = fromReadable('eight hundred seventy five');
+
+  assert.equal(number, 875);
+});
+
+it('Should return 876 when \'eight hundred seventy six\' given', () => {
+  const number = fromReadable('eight hundred seventy six');
+
+  assert.equal(number, 876);
+});
+
+it('Should return 877 when \'eight hundred seventy seven\' given', () => {
+  const number = fromReadable('eight hundred seventy seven');
+
+  assert.equal(number, 877);
+});
+
+it('Should return 878 when \'eight hundred seventy eight\' given', () => {
+  const number = fromReadable('eight hundred seventy eight');
+
+  assert.equal(number, 878);
+});
+
+it('Should return 879 when \'eight hundred seventy nine\' given', () => {
+  const number = fromReadable('eight hundred seventy nine');
+
+  assert.equal(number, 879);
+});
+
+it('Should return 880 when \'eight hundred eighty\' given', () => {
+  const number = fromReadable('eight hundred eighty');
+
+  assert.equal(number, 880);
+});
+
+it('Should return 881 when \'eight hundred eighty one\' given', () => {
+  const number = fromReadable('eight hundred eighty one');
+
+  assert.equal(number, 881);
+});
+
+it('Should return 882 when \'eight hundred eighty two\' given', () => {
+  const number = fromReadable('eight hundred eighty two');
+
+  assert.equal(number, 882);
+});
+
+it('Should return 883 when \'eight hundred eighty three\' given', () => {
+  const number = fromReadable('eight hundred eighty three');
+
+  assert.equal(number, 883);
+});
+
+it('Should return 884 when \'eight hundred eighty four\' given', () => {
+  const number = fromReadable('eight hundred eighty four');
+
+  assert.equal(number, 884);
+});
+
+it('Should return 885 when \'eight hundred eighty five\' given', () => {
+  const number = fromReadable('eight hundred eighty five');
+
+  assert.equal(number, 885);
+});
+
+it('Should return 886 when \'eight hundred eighty six\' given', () => {
+  const number = fromReadable('eight hundred eighty six');
+
+  assert.equal(number, 886);
+});
+
+it('Should return 887 when \'eight hundred eighty seven\' given', () => {
+  const number = fromReadable('eight hundred eighty seven');
+
+  assert.equal(number, 887);
+});
+
+it('Should return 888 when \'eight hundred eighty eight\' given', () => {
+  const number = fromReadable('eight hundred eighty eight');
+
+  assert.equal(number, 888);
+});
+
+it('Should return 889 when \'eight hundred eighty nine\' given', () => {
+  const number = fromReadable('eight hundred eighty nine');
+
+  assert.equal(number, 889);
+});
+
+it('Should return 890 when \'eight hundred ninety\' given', () => {
+  const number = fromReadable('eight hundred ninety');
+
+  assert.equal(number, 890);
+});
+
+it('Should return 891 when \'eight hundred ninety one\' given', () => {
+  const number = fromReadable('eight hundred ninety one');
+
+  assert.equal(number, 891);
+});
+
+it('Should return 892 when \'eight hundred ninety two\' given', () => {
+  const number = fromReadable('eight hundred ninety two');
+
+  assert.equal(number, 892);
+});
+
+it('Should return 893 when \'eight hundred ninety three\' given', () => {
+  const number = fromReadable('eight hundred ninety three');
+
+  assert.equal(number, 893);
+});
+
+it('Should return 894 when \'eight hundred ninety four\' given', () => {
+  const number = fromReadable('eight hundred ninety four');
+
+  assert.equal(number, 894);
+});
+
+it('Should return 895 when \'eight hundred ninety five\' given', () => {
+  const number = fromReadable('eight hundred ninety five');
+
+  assert.equal(number, 895);
+});
+
+it('Should return 896 when \'eight hundred ninety six\' given', () => {
+  const number = fromReadable('eight hundred ninety six');
+
+  assert.equal(number, 896);
+});
+
+it('Should return 897 when \'eight hundred ninety seven\' given', () => {
+  const number = fromReadable('eight hundred ninety seven');
+
+  assert.equal(number, 897);
+});
+
+it('Should return 898 when \'eight hundred ninety eight\' given', () => {
+  const number = fromReadable('eight hundred ninety eight');
+
+  assert.equal(number, 898);
+});
+
+it('Should return 899 when \'eight hundred ninety nine\' given', () => {
+  const number = fromReadable('eight hundred ninety nine');
+
+  assert.equal(number, 899);
+});
+
+it('Should return 900 when \'nine hundred\' given', () => {
+  const number = fromReadable('nine hundred');
+
+  assert.equal(number, 900);
+});
+
+it('Should return 901 when \'nine hundred one\' given', () => {
+  const number = fromReadable('nine hundred one');
+
+  assert.equal(number, 901);
+});
+
+it('Should return 902 when \'nine hundred two\' given', () => {
+  const number = fromReadable('nine hundred two');
+
+  assert.equal(number, 902);
+});
+
+it('Should return 903 when \'nine hundred three\' given', () => {
+  const number = fromReadable('nine hundred three');
+
+  assert.equal(number, 903);
+});
+
+it('Should return 904 when \'nine hundred four\' given', () => {
+  const number = fromReadable('nine hundred four');
+
+  assert.equal(number, 904);
+});
+
+it('Should return 905 when \'nine hundred five\' given', () => {
+  const number = fromReadable('nine hundred five');
+
+  assert.equal(number, 905);
+});
+
+it('Should return 906 when \'nine hundred six\' given', () => {
+  const number = fromReadable('nine hundred six');
+
+  assert.equal(number, 906);
+});
+
+it('Should return 907 when \'nine hundred seven\' given', () => {
+  const number = fromReadable('nine hundred seven');
+
+  assert.equal(number, 907);
+});
+
+it('Should return 908 when \'nine hundred eight\' given', () => {
+  const number = fromReadable('nine hundred eight');
+
+  assert.equal(number, 908);
+});
+
+it('Should return 909 when \'nine hundred nine\' given', () => {
+  const number = fromReadable('nine hundred nine');
+
+  assert.equal(number, 909);
+});
+
+it('Should return 910 when \'nine hundred ten\' given', () => {
+  const number = fromReadable('nine hundred ten');
+
+  assert.equal(number, 910);
+});
+
+it('Should return 911 when \'nine hundred eleven\' given', () => {
+  const number = fromReadable('nine hundred eleven');
+
+  assert.equal(number, 911);
+});
+
+it('Should return 912 when \'nine hundred twelve\' given', () => {
+  const number = fromReadable('nine hundred twelve');
+
+  assert.equal(number, 912);
+});
+
+it('Should return 913 when \'nine hundred thirteen\' given', () => {
+  const number = fromReadable('nine hundred thirteen');
+
+  assert.equal(number, 913);
+});
+
+it('Should return 914 when \'nine hundred fourteen\' given', () => {
+  const number = fromReadable('nine hundred fourteen');
+
+  assert.equal(number, 914);
+});
+
+it('Should return 915 when \'nine hundred fifteen\' given', () => {
+  const number = fromReadable('nine hundred fifteen');
+
+  assert.equal(number, 915);
+});
+
+it('Should return 916 when \'nine hundred sixteen\' given', () => {
+  const number = fromReadable('nine hundred sixteen');
+
+  assert.equal(number, 916);
+});
+
+it('Should return 917 when \'nine hundred seventeen\' given', () => {
+  const number = fromReadable('nine hundred seventeen');
+
+  assert.equal(number, 917);
+});
+
+it('Should return 918 when \'nine hundred eighteen\' given', () => {
+  const number = fromReadable('nine hundred eighteen');
+
+  assert.equal(number, 918);
+});
+
+it('Should return 919 when \'nine hundred nineteen\' given', () => {
+  const number = fromReadable('nine hundred nineteen');
+
+  assert.equal(number, 919);
+});
+
+it('Should return 920 when \'nine hundred twenty\' given', () => {
+  const number = fromReadable('nine hundred twenty');
+
+  assert.equal(number, 920);
+});
+
+it('Should return 921 when \'nine hundred twenty one\' given', () => {
+  const number = fromReadable('nine hundred twenty one');
+
+  assert.equal(number, 921);
+});
+
+it('Should return 922 when \'nine hundred twenty two\' given', () => {
+  const number = fromReadable('nine hundred twenty two');
+
+  assert.equal(number, 922);
+});
+
+it('Should return 923 when \'nine hundred twenty three\' given', () => {
+  const number = fromReadable('nine hundred twenty three');
+
+  assert.equal(number, 923);
+});
+
+it('Should return 924 when \'nine hundred twenty four\' given', () => {
+  const number = fromReadable('nine hundred twenty four');
+
+  assert.equal(number, 924);
+});
+
+it('Should return 925 when \'nine hundred twenty five\' given', () => {
+  const number = fromReadable('nine hundred twenty five');
+
+  assert.equal(number, 925);
+});
+
+it('Should return 926 when \'nine hundred twenty six\' given', () => {
+  const number = fromReadable('nine hundred twenty six');
+
+  assert.equal(number, 926);
+});
+
+it('Should return 927 when \'nine hundred twenty seven\' given', () => {
+  const number = fromReadable('nine hundred twenty seven');
+
+  assert.equal(number, 927);
+});
+
+it('Should return 928 when \'nine hundred twenty eight\' given', () => {
+  const number = fromReadable('nine hundred twenty eight');
+
+  assert.equal(number, 928);
+});
+
+it('Should return 929 when \'nine hundred twenty nine\' given', () => {
+  const number = fromReadable('nine hundred twenty nine');
+
+  assert.equal(number, 929);
+});
+
+it('Should return 930 when \'nine hundred thirty\' given', () => {
+  const number = fromReadable('nine hundred thirty');
+
+  assert.equal(number, 930);
+});
+
+it('Should return 931 when \'nine hundred thirty one\' given', () => {
+  const number = fromReadable('nine hundred thirty one');
+
+  assert.equal(number, 931);
+});
+
+it('Should return 932 when \'nine hundred thirty two\' given', () => {
+  const number = fromReadable('nine hundred thirty two');
+
+  assert.equal(number, 932);
+});
+
+it('Should return 933 when \'nine hundred thirty three\' given', () => {
+  const number = fromReadable('nine hundred thirty three');
+
+  assert.equal(number, 933);
+});
+
+it('Should return 934 when \'nine hundred thirty four\' given', () => {
+  const number = fromReadable('nine hundred thirty four');
+
+  assert.equal(number, 934);
+});
+
+it('Should return 935 when \'nine hundred thirty five\' given', () => {
+  const number = fromReadable('nine hundred thirty five');
+
+  assert.equal(number, 935);
+});
+
+it('Should return 936 when \'nine hundred thirty six\' given', () => {
+  const number = fromReadable('nine hundred thirty six');
+
+  assert.equal(number, 936);
+});
+
+it('Should return 937 when \'nine hundred thirty seven\' given', () => {
+  const number = fromReadable('nine hundred thirty seven');
+
+  assert.equal(number, 937);
+});
+
+it('Should return 938 when \'nine hundred thirty eight\' given', () => {
+  const number = fromReadable('nine hundred thirty eight');
+
+  assert.equal(number, 938);
+});
+
+it('Should return 939 when \'nine hundred thirty nine\' given', () => {
+  const number = fromReadable('nine hundred thirty nine');
+
+  assert.equal(number, 939);
+});
+
+it('Should return 940 when \'nine hundred forty\' given', () => {
+  const number = fromReadable('nine hundred forty');
+
+  assert.equal(number, 940);
+});
+
+it('Should return 941 when \'nine hundred forty one\' given', () => {
+  const number = fromReadable('nine hundred forty one');
+
+  assert.equal(number, 941);
+});
+
+it('Should return 942 when \'nine hundred forty two\' given', () => {
+  const number = fromReadable('nine hundred forty two');
+
+  assert.equal(number, 942);
+});
+
+it('Should return 943 when \'nine hundred forty three\' given', () => {
+  const number = fromReadable('nine hundred forty three');
+
+  assert.equal(number, 943);
+});
+
+it('Should return 944 when \'nine hundred forty four\' given', () => {
+  const number = fromReadable('nine hundred forty four');
+
+  assert.equal(number, 944);
+});
+
+it('Should return 945 when \'nine hundred forty five\' given', () => {
+  const number = fromReadable('nine hundred forty five');
+
+  assert.equal(number, 945);
+});
+
+it('Should return 946 when \'nine hundred forty six\' given', () => {
+  const number = fromReadable('nine hundred forty six');
+
+  assert.equal(number, 946);
+});
+
+it('Should return 947 when \'nine hundred forty seven\' given', () => {
+  const number = fromReadable('nine hundred forty seven');
+
+  assert.equal(number, 947);
+});
+
+it('Should return 948 when \'nine hundred forty eight\' given', () => {
+  const number = fromReadable('nine hundred forty eight');
+
+  assert.equal(number, 948);
+});
+
+it('Should return 949 when \'nine hundred forty nine\' given', () => {
+  const number = fromReadable('nine hundred forty nine');
+
+  assert.equal(number, 949);
+});
+
+it('Should return 950 when \'nine hundred fifty\' given', () => {
+  const number = fromReadable('nine hundred fifty');
+
+  assert.equal(number, 950);
+});
+
+it('Should return 951 when \'nine hundred fifty one\' given', () => {
+  const number = fromReadable('nine hundred fifty one');
+
+  assert.equal(number, 951);
+});
+
+it('Should return 952 when \'nine hundred fifty two\' given', () => {
+  const number = fromReadable('nine hundred fifty two');
+
+  assert.equal(number, 952);
+});
+
+it('Should return 953 when \'nine hundred fifty three\' given', () => {
+  const number = fromReadable('nine hundred fifty three');
+
+  assert.equal(number, 953);
+});
+
+it('Should return 954 when \'nine hundred fifty four\' given', () => {
+  const number = fromReadable('nine hundred fifty four');
+
+  assert.equal(number, 954);
+});
+
+it('Should return 955 when \'nine hundred fifty five\' given', () => {
+  const number = fromReadable('nine hundred fifty five');
+
+  assert.equal(number, 955);
+});
+
+it('Should return 956 when \'nine hundred fifty six\' given', () => {
+  const number = fromReadable('nine hundred fifty six');
+
+  assert.equal(number, 956);
+});
+
+it('Should return 957 when \'nine hundred fifty seven\' given', () => {
+  const number = fromReadable('nine hundred fifty seven');
+
+  assert.equal(number, 957);
+});
+
+it('Should return 958 when \'nine hundred fifty eight\' given', () => {
+  const number = fromReadable('nine hundred fifty eight');
+
+  assert.equal(number, 958);
+});
+
+it('Should return 959 when \'nine hundred fifty nine\' given', () => {
+  const number = fromReadable('nine hundred fifty nine');
+
+  assert.equal(number, 959);
+});
+
+it('Should return 960 when \'nine hundred sixty\' given', () => {
+  const number = fromReadable('nine hundred sixty');
+
+  assert.equal(number, 960);
+});
+
+it('Should return 961 when \'nine hundred sixty one\' given', () => {
+  const number = fromReadable('nine hundred sixty one');
+
+  assert.equal(number, 961);
+});
+
+it('Should return 962 when \'nine hundred sixty two\' given', () => {
+  const number = fromReadable('nine hundred sixty two');
+
+  assert.equal(number, 962);
+});
+
+it('Should return 963 when \'nine hundred sixty three\' given', () => {
+  const number = fromReadable('nine hundred sixty three');
+
+  assert.equal(number, 963);
+});
+
+it('Should return 964 when \'nine hundred sixty four\' given', () => {
+  const number = fromReadable('nine hundred sixty four');
+
+  assert.equal(number, 964);
+});
+
+it('Should return 965 when \'nine hundred sixty five\' given', () => {
+  const number = fromReadable('nine hundred sixty five');
+
+  assert.equal(number, 965);
+});
+
+it('Should return 966 when \'nine hundred sixty six\' given', () => {
+  const number = fromReadable('nine hundred sixty six');
+
+  assert.equal(number, 966);
+});
+
+it('Should return 967 when \'nine hundred sixty seven\' given', () => {
+  const number = fromReadable('nine hundred sixty seven');
+
+  assert.equal(number, 967);
+});
+
+it('Should return 968 when \'nine hundred sixty eight\' given', () => {
+  const number = fromReadable('nine hundred sixty eight');
+
+  assert.equal(number, 968);
+});
+
+it('Should return 969 when \'nine hundred sixty nine\' given', () => {
+  const number = fromReadable('nine hundred sixty nine');
+
+  assert.equal(number, 969);
+});
+
+it('Should return 970 when \'nine hundred seventy\' given', () => {
+  const number = fromReadable('nine hundred seventy');
+
+  assert.equal(number, 970);
+});
+
+it('Should return 971 when \'nine hundred seventy one\' given', () => {
+  const number = fromReadable('nine hundred seventy one');
+
+  assert.equal(number, 971);
+});
+
+it('Should return 972 when \'nine hundred seventy two\' given', () => {
+  const number = fromReadable('nine hundred seventy two');
+
+  assert.equal(number, 972);
+});
+
+it('Should return 973 when \'nine hundred seventy three\' given', () => {
+  const number = fromReadable('nine hundred seventy three');
+
+  assert.equal(number, 973);
+});
+
+it('Should return 974 when \'nine hundred seventy four\' given', () => {
+  const number = fromReadable('nine hundred seventy four');
+
+  assert.equal(number, 974);
+});
+
+it('Should return 975 when \'nine hundred seventy five\' given', () => {
+  const number = fromReadable('nine hundred seventy five');
+
+  assert.equal(number, 975);
+});
+
+it('Should return 976 when \'nine hundred seventy six\' given', () => {
+  const number = fromReadable('nine hundred seventy six');
+
+  assert.equal(number, 976);
+});
+
+it('Should return 977 when \'nine hundred seventy seven\' given', () => {
+  const number = fromReadable('nine hundred seventy seven');
+
+  assert.equal(number, 977);
+});
+
+it('Should return 978 when \'nine hundred seventy eight\' given', () => {
+  const number = fromReadable('nine hundred seventy eight');
+
+  assert.equal(number, 978);
+});
+
+it('Should return 979 when \'nine hundred seventy nine\' given', () => {
+  const number = fromReadable('nine hundred seventy nine');
+
+  assert.equal(number, 979);
+});
+
+it('Should return 980 when \'nine hundred eighty\' given', () => {
+  const number = fromReadable('nine hundred eighty');
+
+  assert.equal(number, 980);
+});
+
+it('Should return 981 when \'nine hundred eighty one\' given', () => {
+  const number = fromReadable('nine hundred eighty one');
+
+  assert.equal(number, 981);
+});
+
+it('Should return 982 when \'nine hundred eighty two\' given', () => {
+  const number = fromReadable('nine hundred eighty two');
+
+  assert.equal(number, 982);
+});
+
+it('Should return 983 when \'nine hundred eighty three\' given', () => {
+  const number = fromReadable('nine hundred eighty three');
+
+  assert.equal(number, 983);
+});
+
+it('Should return 984 when \'nine hundred eighty four\' given', () => {
+  const number = fromReadable('nine hundred eighty four');
+
+  assert.equal(number, 984);
+});
+
+it('Should return 985 when \'nine hundred eighty five\' given', () => {
+  const number = fromReadable('nine hundred eighty five');
+
+  assert.equal(number, 985);
+});
+
+it('Should return 986 when \'nine hundred eighty six\' given', () => {
+  const number = fromReadable('nine hundred eighty six');
+
+  assert.equal(number, 986);
+});
+
+it('Should return 987 when \'nine hundred eighty seven\' given', () => {
+  const number = fromReadable('nine hundred eighty seven');
+
+  assert.equal(number, 987);
+});
+
+it('Should return 988 when \'nine hundred eighty eight\' given', () => {
+  const number = fromReadable('nine hundred eighty eight');
+
+  assert.equal(number, 988);
+});
+
+it('Should return 989 when \'nine hundred eighty nine\' given', () => {
+  const number = fromReadable('nine hundred eighty nine');
+
+  assert.equal(number, 989);
+});
+
+it('Should return 990 when \'nine hundred ninety\' given', () => {
+  const number = fromReadable('nine hundred ninety');
+
+  assert.equal(number, 990);
+});
+
+it('Should return 991 when \'nine hundred ninety one\' given', () => {
+  const number = fromReadable('nine hundred ninety one');
+
+  assert.equal(number, 991);
+});
+
+it('Should return 992 when \'nine hundred ninety two\' given', () => {
+  const number = fromReadable('nine hundred ninety two');
+
+  assert.equal(number, 992);
+});
+
+it('Should return 993 when \'nine hundred ninety three\' given', () => {
+  const number = fromReadable('nine hundred ninety three');
+
+  assert.equal(number, 993);
+});
+
+it('Should return 994 when \'nine hundred ninety four\' given', () => {
+  const number = fromReadable('nine hundred ninety four');
+
+  assert.equal(number, 994);
+});
+
+it('Should return 995 when \'nine hundred ninety five\' given', () => {
+  const number = fromReadable('nine hundred ninety five');
+
+  assert.equal(number, 995);
+});
+
+it('Should return 996 when \'nine hundred ninety six\' given', () => {
+  const number = fromReadable('nine hundred ninety six');
+
+  assert.equal(number, 996);
+});
+
+it('Should return 997 when \'nine hundred ninety seven\' given', () => {
+  const number = fromReadable('nine hundred ninety seven');
+
+  assert.equal(number, 997);
+});
+
+it('Should return 998 when \'nine hundred ninety eight\' given', () => {
+  const number = fromReadable('nine hundred ninety eight');
+
+  assert.equal(number, 998);
+});
+
+it('Should return 999 when \'nine hundred ninety nine\' given', () => {
+  const number = fromReadable('nine hundred ninety nine');
+
+  assert.equal(number, 999);
+});
+
+it('Should return TOO_BIG when \'one thousand\' given', () => {
+  const number = fromReadable('one thousand');
+
+  assert.equal(number, TOO_BIG);
+});
+
+it('Should return CAN_NOT_READ when \'bla-bla-bla\' given', () => {
+  const number = fromReadable('bla-bla-bla');
+
+  assert.equal(number, CAN_NOT_READ);
+});
+
+it('Should return TOO_BIG when \'two thousand five\' given', () => {
+  const number = fromReadable('two thousand five');
+
+  assert.equal(number, TOO_BIG);
 });

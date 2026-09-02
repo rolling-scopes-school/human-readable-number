@@ -1,4 +1,4 @@
-module.exports = function toReadable (number) {
+function toReadable (number) {
     
     function simpleNumber(simpleNum){
         switch (simpleNum) {
@@ -123,3 +123,86 @@ module.exports = function toReadable (number) {
 
     return std;
 }
+
+const CAN_NOT_READ = 'Can not read this number';
+const TOO_BIG = 'This number is greater than 999';
+
+function fromReadable (text) {
+
+    const SIMPLE = {
+        zero: 0,
+        one: 1,
+        two: 2,
+        three: 3,
+        four: 4,
+        five: 5,
+        six: 6,
+        seven: 7,
+        eight: 8,
+        nine: 9,
+        ten: 10,
+        eleven: 11,
+        twelve: 12,
+        thirteen: 13,
+        fourteen: 14,
+        fifteen: 15,
+        sixteen: 16,
+        seventeen: 17,
+        eighteen: 18,
+        nineteen: 19
+    };
+
+    const TENS = {
+        twenty: 20,
+        thirty: 30,
+        forty: 40,
+        fifty: 50,
+        sixty: 60,
+        seventy: 70,
+        eighty: 80,
+        ninety: 90
+    };
+
+    const SCALES = ['thousand', 'million', 'billion', 'trillion'];
+
+    if( typeof text !== 'string' ){
+        return CAN_NOT_READ;
+    }
+
+    const words = text.trim().toLowerCase().split(/\s+/).filter(Boolean);
+
+    if( words.length === 0 ){
+        return CAN_NOT_READ;
+    }
+
+    let num = 0;
+
+    for( const word of words ){
+        if( SCALES.includes(word) ){
+            return TOO_BIG;
+        } else if( word === 'hundred' ){
+            if( num === 0 ){
+                return CAN_NOT_READ;
+            }
+            num = num * 100;
+        } else if( word in SIMPLE ){
+            num = num + SIMPLE[word];
+        } else if( word in TENS ){
+            num = num + TENS[word];
+        } else {
+            return CAN_NOT_READ;
+        }
+
+        if( num > 999 ){
+            return TOO_BIG;
+        }
+    }
+
+    return num;
+}
+
+module.exports = toReadable;
+module.exports.toReadable = toReadable;
+module.exports.fromReadable = fromReadable;
+module.exports.CAN_NOT_READ = CAN_NOT_READ;
+module.exports.TOO_BIG = TOO_BIG;
